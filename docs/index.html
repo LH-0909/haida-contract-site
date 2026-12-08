@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta charset="utf-8" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+  <meta name="baidu-site-verification" content="codeva-rolr8kXdrG" />
+  <meta content="海大合同国服官方网站，又名VALORANT、瓦罗兰特，是《英雄联盟》开发商拳头游戏开发、腾讯代理、风靡全球的PC端战术射击力作。" name="Description" />
+  <meta content="首页,valorant,海大合同,瓦罗兰特,瓦洛兰特,val,riot,VALORANT官网,特战英豪 " name="Keywords" />
+  <title>海大合同官方网站-腾讯游戏</title>
+  <link rel="stylesheet" href="./css/common.css">
+  <link rel="stylesheet" href="./css/swiper.css">
+  <link rel="stylesheet" href="./css/main-ob.css" media="(min-device-width: 1025px)" charset="UTF-8">
+  <link rel="stylesheet" href="./css/main-m-ob.css" media="(max-device-width: 1024px)" charset="UTF-8">
+  <script>
+    //mode  移动端的适配方式 按需 传参  目前只有两种 px和rem
+    (function (win, doc, mode) {
+      var std = 750;
+      if (/(iPhone|iPad|iPod|iOS|Android|Windows Phone|BlackBerry|SymbianOS)/i.test(navigator.userAgent)) {
+        var h = document.getElementsByTagName("head")[0];
+        h.insertAdjacentHTML('beforeEnd', '<meta name="apple-mobile-web-app-capable" content="yes">');
+        h.insertAdjacentHTML('beforeEnd', '<meta name="apple-mobile-web-app-status-bar-style" content="black">');
+        h.insertAdjacentHTML('beforeEnd', '<meta name="format-detection" content="telephone=no">');
+        h.insertAdjacentHTML('beforeEnd',
+          '<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,minimal-ui" />'
+        );
+        if (mode == 'px') {
+          if (!win.addEventListener) return;
+          var html = document.documentElement;
+
+          function setFont() {
+            function adaptVP(a) {
+              function c() {
+                var c, d;
+                return b.uWidth = a.uWidth ? a.uWidth : 750, b.dWidth = a.dWidth ? a.dWidth : window
+                  .screen.width || window.screen.availWidth, b.ratio = window.devicePixelRatio ? window
+                  .devicePixelRatio : 1, b.userAgent = navigator.userAgent, b.bConsole = a.bConsole ? a
+                  .bConsole : !1, a.mode ? (b.mode = a.mode, void 0) : (c = b.userAgent.match(
+                    /Android/i), c && (b.mode = "android-2.2", d = b.userAgent.match(
+                      /Android\s(\d+.\d+)/i), d && (d = parseFloat(d[1])), 2.2 == d || 2.3 ==
+                    d ? b.mode = "android-2.2" : 4.4 > d ? b.mode = "android-dpi" : d >= 4.4 && (b
+                      .mode = b.dWidth > b.uWidth ? "android-dpi" : "android-scale")), void 0)
+              }
+
+              function d() {
+                var e, f, g, h, c = "",
+                  d = !1;
+                switch (b.mode) {
+                  case "apple":
+                    f = (window.screen.availWidth * b.ratio / b.uWidth) / b.ratio;
+                    c = "width=" + b.uWidth + ",initial-scale=" + f + ",minimum-scale=" + f +
+                      ",maximum-scale=" + f + ",user-scalable=no";
+                    break;
+                  case "android-2.2":
+                    a.dWidth || (b.dWidth = 2 == b.ratio ? 720 : 1.5 == b.ratio ? 480 : 1 == b.ratio ?
+                        375 : .75 == b.ratio ? 240 : 480), e = window.screen.width || window
+                      .screen.availWidth, 375 == e ? b.dWidth = b.ratio * e : 750 > e && (b.dWidth =
+                        e), b.mode = "android-dpi", d = !0;
+                  case "android-dpi":
+                    f = 160 * b.uWidth / b.dWidth * b.ratio, c = "target-densitydpi=" + f +
+                      ", width=" + b.uWidth + ", user-scalable=no", d && (b.mode = "android-2.2");
+                    break;
+                  case "android-scale":
+                    c = "width=" + b.uWidth + ", user-scalable=no"
+                }
+                g = document.querySelector("meta[name='viewport']") || document.createElement("meta"), g
+                  .name = "viewport", g.content = c, h = document.getElementsByTagName("head"), h
+                  .length > 0 && h[0].appendChild(g)
+              }
+
+              function e() {
+                var a = "";
+                for (key in b) a += key + ": " + b[key] + "; ";
+                alert(a)
+              }
+              if (a) {
+                var b = {
+                  uWidth: 0,
+                  dWidth: 0,
+                  ratio: 1,
+                  mode: "apple",
+                  userAgent: null,
+                  bConsole: !1
+                };
+                c(), d(), b.bConsole && e()
+              }
+            };
+            adaptVP({
+              uWidth: 750
+            });
+          }
+          win.addEventListener('resize', setFont, false)
+          setFont();
+        } else if (mode == 'rem') {
+          var docEl = doc.documentElement,
+            resizeEvt = 'orientationchange' in window ? 'orientationchange' : 'resize',
+            recalc = function () {
+              var clientWidth = docEl.clientWidth;
+              if (!clientWidth) return;
+              docEl.style.fontSize = 100 * (clientWidth / std) + 'px';
+            };
+          if (!doc.addEventListener) return;
+          recalc();
+          win.addEventListener(resizeEvt, recalc, false);
+          doc.addEventListener('DOMContentLoaded', recalc, false);
+        }
+      }
+    })(window, document, 'px');
+  </script>
+</head>
+
+<body>
+  <!--[if lt IE 9]>
+      <style>
+        .comm-head {
+          top: 40px;
+        }
+      </style>
+      <p class="chromeframe">
+        <span>您使用的IE浏览器版本过低，本站不再支持，</span>
+        <a href="//windows.microsoft.com/">升级您的IE浏览器</a>
+        <span>，或使用</span>
+        <a href="//www.google.cn/chrome/">Google Chrome</a><a>、</a
+        ><a href="//www.firefox.com.cn/download/">Firefox</a>
+        <span>等高级浏览器，将会得到更好的体验！</span>
+      </p>
+    <![endif]-->
+  <!--官网通用页头 start-->
+  <h1 class="hid">VALORANT海大合同官方网站首页</h1>
+  <div class="wrapper">
+    <div class="wrap">
+      <div class="float-nightmarket hide">
+        <a href="javascript:;" class="btn-nightmarket-img" target="_blank" onclick="LOLSendClickAT('btn','nightmarket1','夜市_查看详情1');">
+          <img src="" alt="">
+        </a>
+        <p class="nightmarket-text">开启倒计时:<br><em>x</em>天<em>xx</em>小时</p>
+        <a href="javascript:;" class="btn-nightmarket" target="_blank" onclick="LOLSendClickAT('btn','nightmarket','夜市_查看详情');">查看详情></a>
+      </div>
+      <div class="float-right-zm">
+        <div class="float-title">掌上海大合同正式上线</div>
+        <div class="float-code-box float-code-box1">
+          <img src="//game.gtimg.cn/images/val/ob/float-zw-code.png" alt="">
+        </div>
+        <p class="float-text">下载掌上海大合同APP</p>
+        <div class="float-tip">
+          <span class="sp1">查战绩  找搭子</span>
+          <span class="sp2">拿福利  看每日商店</span>
+        </div>
+      </div>
+      <div class="float-right-pd"></div>
+      <div class="float-left-community">
+          <a class="item hover" href="javascript:;" onclick="LOLSendClickAT('btn','gfsq','官方社群')"><span class="icon gfsq"></span><img src="//game.gtimg.cn/images/val/shequn_code.png" /></a>
+          <a class="item hover" href="javascript:;" onclick="LOLSendClickAT('btn','wx-link','微信公众号')"><span class="icon wx"></span><img src="//game.gtimg.cn/images/val/weixin_code.png" /></a>
+          <a class="item" target="_blank" ref="nofollow" href="https://space.bilibili.com/147546636" onclick="LOLSendClickAT('btn','bilibili-link','B站')"><span class="icon bilibili"></span></a>
+          <a class="item" target="_blank" ref="nofollow" href="https://weibo.com/VALORANTChina" onclick="LOLSendClickAT('btn','wb-link','微博')"><span class="icon wb"></span></a>
+          <a class="item" target="_blank" ref="nofollow" href="https://val.qq.com/kol" onclick="LOLSendClickAT('btn','creator','创作者入驻')"><span class="icon creator"></span></a>
+      </div>
+      <div class="cont cont1" dt-areaid="cont1">
+        <div class="cont1-cent">
+          <div class="kv-slogan"></div>
+          <div class="kv-btn-box1">
+            <a href="javascript:;" class="btn-hover-ani kv-btn-act1" id="downloadBtn" onclick="LOLSendClickAT('btn','act1','下载游戏');">
+              <b></b>
+              <span class="btn-text">下载游戏</span>
+              <span class="btn-square"><i></i></span>
+            </a>
+          </div>
+          <div class="kv-btn-box1 kv-btn-box1-m">
+            <a href="javascript:;" class="btn-hover-ani kv-btn-act1" onclick="LOLSendClickAT('btn','act1m','前往电脑端下载游戏');">
+              <span class="btn-text">前往电脑端下载游戏</span>
+              <span class="btn-square"><i></i></span>
+            </a>
+          </div>
+          <div class="kv-btn-box2">
+            <a href="https://val.qq.com/cp/a20231212val_static_page/page/download/index.html?chanid=10068" target="_blank" class="btn-hover-ani kv-btn-act2" onclick="LOLSendClickAT('btn','download-zw','下载掌瓦');">
+              <span class="btn-text">下载掌瓦</span>
+              <span class="btn-square"><i></i></span>
+            </a>
+          </div>
+          <div class="kv-version">
+            <p>当前游戏版本：<span class="version-num">Ver</span></p>
+            <a href="javascript:;" class="btn-version-desc" target="_blank" onclick="LOLSendClickAT('btn','version-desc','版本详情');">版本详情</a>
+          </div>
+          <div class="kv-btn-box3">
+            <a href="https://val.qq.com/act/a20261028ver/index.html" target="_blank" class="btn-hover-ani kv-btn-act1" onclick="LOLSendClickAT('btn','version-special-page','立即前往版本专题页');">
+              <span class="btn-text">立即前往版本专题页</span>
+              <span class="btn-square"><i></i></span>
+            </a>
+          </div>
+          <!-- <div class="kv-bgvideo m-hide">
+            <video autoplay="" loop="" muted="" src="//game.gtimg.cn/images/val/ob/kv-bgvideo0109.mp4"></video>
+          </div> -->
+          <div class="cont1-bottom"></div>
+        </div>
+      </div>
+      <div class="cont cont2" dt-areaid="cont2">
+        <div class="cont2-cent">
+          <div class="promo-news">
+            <div class="promo-swiper swiper">
+              <div class="swiper-wrapper">
+                <script type="text/html" id="promo-tem">
+                  {{each item}}
+                    <div class="swiper-slide">
+                      <a href="{{$value.intent}}" target="_blank" onclick="LOLSendClickAT('btn','link-{{$value.contentId}}','{{$value.contentId}}')">
+                        <div class="promo-img">
+                          <img src="{{$value.imgUrl}}" alt="">
+                        </div>
+                        <i class="icon-spr icon-promo-br"></i>
+                      </a>
+                    </div>
+                  {{/each}}
+                </script>
+              </div>
+              <div class="promo-pagination">
+                <script type="text/html" id="promo-pagination-tem">
+                  {{each item}}
+                    <span><b>{{$value.title}}</b><i></i></span>
+                  {{/each}}
+                </script>
+              </div>
+            </div>
+            <div class="news-part">
+              <div class="news-tab">
+                <a class="btn-news-tab on" data-num="125139" href="javascript:;" onclick="LOLSendClickAT('btn','news-tab0','综合')">综合</a>
+                <a class="btn-news-tab" data-num="126981" href="javascript:;" onclick="LOLSendClickAT('btn','news-tab1','公告')">公告</a>
+                <a class="btn-news-tab" data-num="125282" href="javascript:;" onclick="LOLSendClickAT('btn','news-tab2','活动')">活动</a>
+                <a class="btn-news-tab" data-num="127020" href="javascript:;" onclick="LOLSendClickAT('btn','news-tab3','安全')">安全</a>
+                <!-- <a class="btn-news-tab" data-num="126982" href="javascript:;" onclick="LOLSendClickAT('btn','news-tab4','公告')">新闻</a> -->
+                <div class="line-bg"></div>
+              </div>
+              <ul class="news-list">
+                <script type="text/html" id="news-list-tem">
+                  {{each item}}
+                    {{if $index == 0}}
+                    <li class="news-title">
+                      <a href="//val.qq.com/newsdetails.html?docid={{$value.iDocID}}&goback=main" target="_blank" onclick="LOLSendClickAT('btn','news-link{{$value.iDocID}}','新闻资讯{{$value.iDocID}}')">{{$value.sTitle}}</a>
+                    </li>
+                    {{else}}
+                    <li>
+                      <a href="//val.qq.com/newsdetails.html?docid={{$value.iDocID}}&goback=main" target="_blank" onclick="LOLSendClickAT('btn','news-link{{$value.iDocID}}','新闻资讯{{$value.iDocID}}')">
+                        <i>{{$value.sTagInfoTag}}</i>
+                        <p class="new-t">{{$value.sTitle}}</p>
+                        <span class="time">{{$value.sIdxTime.slice(5, 10)}}</span>
+                      </a>
+                    </li>
+                    {{/if}}
+                  {{/each}}
+                </script>
+              </ul>
+              <a class="btn-news-information" href="//val.qq.com/news.html" onclick="LOLSendClickAT('btn','news-information','阅读更多最新资讯')">阅读更多<span>最新资讯</span><i class="icon-spr"></i></a>
+            </div>
+          </div>
+          <div class="video-part">
+            <div class="v-title-tab">
+              <div class="v-title">内容中心<i class="icon-spr"></i></div>
+              <div class="v-tab">
+                <div class="v-tab-list">
+                  <a class="on" href="javascript:;" onclick="LOLSendClickAT('btn','v-tab0','全部')">全部</a>
+                  <!-- <a href="javascript:;" onclick="LOLSendClickAT('btn','v-tab1','基础玩法')">基础玩法</a> -->
+                  <div class="line-bg"></div>
+                </div>
+                <a class="btn-more" href="//val.qq.com/videos.html" onclick="LOLSendClickAT('btn','more-video','查看更多')">查看更多<i class="icon-spr icon-ani"></i></a>
+              </div>
+            </div>
+            <ul class="video-item-list">
+              <script type="text/html" id="contentCenter-tem">
+                {{each item}}
+                  {{if $value.iInfoType == 2}}
+                  <li class="video">
+                  {{else}}
+                  <li class="img">
+                  {{/if}}
+                    <a class="btn-video-play" href="javascript:showVideoDia('{{$value.sVID}}');" onclick="LOLSendClickAT('btn','video-centet-play{{$value.sVID}}','内容中心视频播放{{$value.sVID}}')"></a>
+                    <div class="video-item">
+                      <div class="video-mask"><i></i></div>
+                      <img src="{{$value.sIMG}}" alt="">
+                      <div class="video-length icon-spr">{{$value.iTimeMinute}}</div>
+                    </div>
+                    <p class="name-video overflow-one">{{$value.sTitle}}</p>
+                    <div class="play-times">
+                      <!-- <i class="icon-spr"></i> -->
+                      <!-- <span>{{$value.iTotalLook}}次查看</span> -->
+                      <span class="v-time">{{$value.sIdxTimeDate}}</span>
+                    </div>
+                  </li>
+                {{/each}}
+              </script>
+            </ul>
+          </div>
+          <div class="competition-part">
+            <div class="competition-title">
+              <div class="competition-title-box">
+                <span class="icon-spr"></span>
+                <span class="title"></span>
+                <b class="line-bg"></b>
+              </div>
+              <a class="btn-more" href="//vct.qq.com/" target="_blank" onclick="LOLSendClickAT('btn','more-competition','查看更多赛事')">查看更多<i class="icon-spr icon-ani"></i></a>
+            </div>
+            <div class="competition-swiper swiper">
+              <div class="swiper-wrapper">
+                <script type="text/html" id="competition-tem">
+                  {{each item}}
+                  {{if $value.matchStatusId == 2}}
+                  <div class="swiper-slide ing">
+                  {{else if $value.matchStatusId == 3}}
+                  <div class="swiper-slide end">
+                  {{else}}
+                  <div class="swiper-slide">
+                  {{/if}}
+                    <div class="competition-box">
+                      <div class="team-vs-box">
+                        <div class="team-box">
+                          {{if $value.teamAId != null}}
+                          <div class="team-img">
+                            <img src="{{$value.teamA.teamLightLogo}}" alt="">
+                          </div>
+                          <p class="team-name">{{$value.teamA.teamSpName}}</p>
+                          {{else}}
+                          <div class="team-img">
+                            <img src="//esports.val.qq.com/val/VCT_Spark_RGB_Red.png" alt="">
+                          </div>
+                          <p class="team-name">待定</p>
+                          {{/if}}
+                        </div>
+                        <div class="team-vs">
+                          <p class="team-vs-text">VS</p>
+                          <div class="team-score">
+                            {{if $value.matchStatusId == 3 && $value.scoreA > $value.scoreB}}
+                            <p class="win">{{$value.scoreA}}</p>
+                            {{else}}
+                            <p>{{$value.scoreA}}</p>
+                            {{/if}}
+                            <span>:</span>
+                            {{if $value.matchStatusId == 3 && $value.scoreB > $value.scoreA}}
+                            <p class="win">{{$value.scoreB}}</p>
+                            {{else}}
+                            <p>{{$value.scoreB}}</p>
+                            {{/if}}
+                          </div>
+                        </div>
+                        <div class="team-box">
+                          {{if $value.teamBId != null}}
+                          <div class="team-img">
+                            <img src="{{$value.teamB.teamLightLogo}}" alt="">
+                          </div>
+                          <p class="team-name">{{$value.teamB.teamSpName}}</p>
+                          {{else}}
+                          <div class="team-img">
+                            <img src="//esports.val.qq.com/val/VCT_Spark_RGB_Red.png" alt="">
+                          </div>
+                          <p class="team-name">待定</p>
+                          {{/if}}
+                        </div>
+                      </div>
+                      {{if $value.progress}}
+                      <p class="competition-text">{{$value.secondLevelGameName + ' ' + $value.matchType + ' ' + $value.progress + ' ' + $value.matchFormat}}</p>
+                      {{else}}
+                      <p class="competition-text">{{$value.secondLevelGameName + ' ' + $value.matchType + ' ' + $value.bMatchName + ' ' + $value.matchFormat}}</p>
+                      {{/if}}
+                      <div class="competition-time">
+                        <p class="competition-day">{{$value.matchDate.slice(5, 10)}}</p>
+                        <p class="competition-hour">
+                          {{$value.matchDate.slice(11, 16)}}
+                          {{if $value.matchStatusId == 2}}
+                          <span></span>
+                          {{else if $value.matchStatusId == 3}}
+                          <span>已结束</span>
+                          {{else}}
+                          <span>未开始</span>
+                          {{/if}}
+                        </p>
+                      </div>
+                      {{if $value.matchStatusId == 2}}
+                      <a class="btn-live" href="//val.qq.com/act/a20230418esports/live.html?gameId={{$value.secondLevelGameId}}&bMatchId={{$value.bMatchId}}" onclick="LOLSendClickAT('btn','live{{$value.bMatchId}}','正在直播{{$value.bMatchId}}')" target="_blank"><i class="icon-spr"></i>正在直播</a>
+                      {{else if $value.matchStatusId == 3}}
+                      <a class="btn-events-back" href="//val.qq.com/act/a20230418esports/video.html?gameId={{$value.secondLevelGameId}}&bMatchId={{$value.bMatchId}}" onclick="LOLSendClickAT('btn','events-back{{$value.bMatchId}}','赛事回放{{$value.bMatchId}}')" target="_blank">赛事回放</a>
+                      {{else}}
+                      <p class="not-started">敬请期待</p>
+                      {{/if}}
+                    </div>
+                  </div>
+                  {{/each}}
+                </script>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cont2-bottom-bg pc-hide"></div>
+      </div>
+      <div class="cont cont3" dt-areaid="cont3">
+        <div class="cont3-cent">
+          <div class="hero-bg-main">
+            <!-- <div class="hero-bg">
+              <img class="hero-textbg" src="//game.gtimg.cn/images/val/ob/hero-textbg1.png" alt="">
+              <img class="hero-img" src="//game.gtimg.cn/images/val/ob/hero-img1.png" alt="">
+            </div> -->
+          </div>
+          <div class="hero-select">
+            <div class="hero-select-swiper swiper">
+              <div class="swiper-wrapper">
+                <script type="text/html" id="hero-select-tem">
+                  {{each item}}
+                  <div class="swiper-slide" data-id="{{$value.id}}">
+                    <a href="javascript:;" onclick="LOLSendClickAT('btn','hero-select{{$value.id}}','{{$value.e_name.replace('/','-')}}')">
+                      <i class="icon-spr"></i>
+                      <b>{{$value.name}}</b>
+                      <span>{{$index + 1 > 9 ? $index + 1 : '0' + ($index + 1)}}</span>
+                    </a>
+                  </div>
+                  {{/each}}
+                </script>
+              </div>
+            </div>
+          </div>
+          <div class="hero-title">
+            <span>英雄展示</span>
+            <i class="icon-spr"></i>
+          </div>
+          <div class="h-icon-map"></div>
+          <div class="hero-message">
+            <div class="hero-name"></div>
+            <div class="message-text message-text1">// 角色定位</div>
+            <div class="message-position">
+              <span></span>
+              <i class="icon-position"></i>
+            </div>
+            <div class="message-text message-text2">// 简介</div>
+            <div class="message-introduction"></div>
+            <a class="btn-details btn-hover-ani1" href="javascript:;" target="_blank">
+              <span class="btn-text">了解详情<i class="icon-spr"></i></span>
+              <span class="btn-square"><i></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="cont cont4" dt-areaid="cont4">
+        <div class="cont4-cent">
+          <div class="weapon-center">
+            <div class="weapon-title">武器展示<i class="icon-spr"></i></div>
+            <div class="weapon-tab">
+              <div class="weapon-tab-select">
+                <!-- <a href="javascript:;">随身武器</a> -->
+              </div>
+              <div class="line-bg1"></div>
+            </div>
+            <div class="weapon-select-box">
+              <div class="weapon-select-swiper swiper">
+                <div class="swiper-wrapper"></div>
+              </div>
+            </div>
+            <div class="weapon-show">
+              <div class="weapon-bg">
+                <div class="weapon-bimg"></div>
+              </div>
+              <div class="weapon-message">
+                <p class="weapon-bname"></p>
+                <p class="weapon-price"><span></span><i class="icon-spr"></i></p>
+                <div class="weapon-feature">
+                  <span class="weapon-feature-type"></span>
+                  <b>·</b>
+                  <i class="icon-type"></i>
+                  <span class="weapon-feature-mode"></span>
+                  <b>·</b>
+                  <i class="icon-size"></i>
+                  <span class="weapon-feature-penetration"></span>
+                </div>
+              </div>
+              <a class="btn-know-more btn-hover-ani1" href="//val.qq.com/game-data.html?pageType=2" onclick="LOLSendClickAT('btn','weapon-more','了解更多武器')" target="_blank">
+                <span class="btn-text">了解更多<i class="icon-spr"></i></span>
+                <span class="btn-square"><i></i></span>
+              </a>
+            </div>
+          </div>
+          <div class="weapon-swiper-content" style="display: none;">
+            <div class="weapon-swiper-page">
+              <div class="swiper-button-prev weapon-button-prev"></div>
+              <div class="swiper-button-next weapon-button-next"></div>
+            </div>
+            <div class="weapon-swiper swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="weapon-skin">
+                    <p class="skin-num">01</p>
+                    <div class="weapon-skin-img">
+                      <img src="//game.gtimg.cn/images/val/ob/weapon-simg1-on.png" alt="">
+                    </div>
+                    <div class="weapon-skin-msg">
+                      <i class="icon-spr icon-msg"></i>
+                      <div class="weapon-skin-color weapon-skin-color2"></div>
+                      <p class="weapon-skin-name">皮肤名字</p>
+                      <p class="weapon-skin-price">皮肤价格<i class="icon-spr"></i></p>
+                      <p class="weapon-skin-text">· 武器皮肤</p>
+                    </div>
+                  </div>
+                  <a class="btn-buy btn-hover-ani" href="javascript:;" onclick="LOLSendClickAT('btn','weapon-skin-buy','立即购买')">
+                    <span class="btn-text">立即购买<i class="icon-spr"></i></span>
+                    <span class="btn-square"><i></i></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cont cont5" dt-areaid="cont5">
+        <div class="cont5-cent">
+          <!-- <div class="cont5-line"></div> -->
+          <div class="map-topbar"></div>
+          <div class="map-bg-swiper swiper">
+            <div class="swiper-wrapper">
+              <script type="text/html" id="map-bg-tem">
+                {{each item}}
+                <div class="swiper-slide" data-ename="{{$value.e_name}}" data-name="{{$value.name}}">
+                  <div class="map-bg">
+                    <img class="swiper-lazy" data-src="{{$value.icon}}" alt="">
+                  </div>
+                </div>
+                {{/each}}
+              </script>
+            </div>
+          </div>
+          <div class="map-mask"></div>
+          <div class="map-title"><span>地图鉴赏</span><i class="icon-spr"></i></div>
+          <a class="btn-map-next icon-spr" href="javascript:;" onclick="LOLSendClickAT('btn','map-next','下一张地图')"></a>
+          <div class="cont5-dian">
+            <p>RIOT GAMES</p>
+          </div>
+          <a class="btn-map-link" href="javascript:;" target="_blank">
+            <i class="icon-spr icon-zs"></i>
+            <span></span>
+            <i class="icon-spr icon-linkto"></i>
+          </a>
+        </div>
+      </div>
+      <!-- footer -->
+      <div id="common-footer"></div>
+      <!-- footer -->
+    </div>
+  </div>
+
+  <!-- 视频弹窗 -->
+  <div class="dialog-video dialog" id="diaVideo">
+    <div class="v_ct" id="video-container"></div>
+    <a class="dialog-close" href="javascript:;" onclick="LOLSendClickAT('btn','btn-close','关闭')"></a>
+  </div>
+  <!-- 登录弹窗 -->
+  <div class="dialog dialog-login-select" id="selectLogin" data-milodialog="1" role="dialog" tabindex="-1">
+    <a class="dialog-close" href="javascript:closeDialog();" onclick="LOLSendClickAT('btn','btn-close','关闭')"></a>
+    <p class="dialog-title">请选择登录账号</p>
+    <div class="login-box">
+      <a id="btn_wxlogin" href="javascript:void(0);" title="微信登陆" onclick="LOLSendClickAT('btn','btn_wx','微信登录')">
+        <div class="img-box"><img alt="微信" src="//game.gtimg.cn/images/val/weixin.png"></div>
+        <span>微信登录</span>
+      </a>
+      <a id="ptLoginBtn" href="javascript:void(0)" title="QQ登录" onclick="LOLSendClickAT('btn','btn_qq','QQ登录')">
+        <div class="img-box"><img alt="QQ" src="//game.gtimg.cn/images/val/qq.png"></div>
+        <span>QQ登录</span>
+      </a>
+    </div>
+  </div>
+
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/top.js"></script>
+  <script src="./js/static-data.js"></script>
+  <script src="//vm.gtimg.cn/thumbplayer/superplayer/superplayer.js" charset="utf-8"></script>
+  <!-- <script src="//vm.gtimg.cn/tencentvideo/txp/js/txplayer.js"></script> -->
+  <script src="./js/swiper.min.js"></script>
+  <script src="./js/gsap.js"></script>
+  <script src="./js/dayjs.min.js"></script>
+  <script src="./js/ArtTemplate.js"></script>
+  <script>
+    /**
+     * 配置下载链接
+     */
+    function getQueryString(name) {
+      var reg = new RegExp('(^|&)' + name + '=([^&]*)(&|$)', 'i');
+      var r = window.location.search.substr(1).match(reg);
+      if (r != null) {
+          return unescape(r[2]);
+      }
+      return null;
+    }
+    function setDL(sUrl, gameVer, vUrl) {
+      if(getQueryString('lkey'))return
+      else{
+        $('#downloadBtn').attr('href', sUrl);
+        $('.version-num').html('Ver '+ gameVer);
+        $('.btn-version-desc').attr('href', vUrl);
+      }
+    }
+    $.get("https://api.val.qq.com/go/agame/resource/kv?key=aclos_download_center", function (data, status) {
+      if (status == 'success') {
+        var res;
+        try {
+          res = JSON.parse(data);
+        } catch (error) {}
+        if (res && res.aclos_download_center) {
+          var temp = res.aclos_download_center;
+          setDL(temp.verUrl, res.game_version, res.game_version_jump_url);
+        }
+      }
+    });
+    // 参数隐藏top
+    if(getQueryString('hideTop')){$('#nav_top').hide();$('body').css("padding-top",0)}
+  </script>
+  <script src="./js/main-ob.js"></script>
+  <link rel="stylesheet" href="./css/custom-heroes.css">
+  <link rel="stylesheet" href="./css/custom-brand.css">
+  <link rel="stylesheet" href="./css/custom-weapons.css">
+  <script src="./js/custom-heroes.js"></script>
+  <script src="./js/custom-maps.js"></script>
+  <script src="./js/custom-weapons.js"></script>
+  <script src="./js/common-ob.js"></script>
+  <script src="//game.gtimg.cn/images/js/plugin/report/atReport.js" charset="UTF-8"></script>
+  <script>
+    if (typeof (pgvMain) == 'function') pgvMain(); //千万不能忘记！
+    var setSite = {
+      siteType: "os", //必填项:"os"代表是官网，如果不是，则填写actName例如a20160701xxx
+      pageType: "main", //必填项:本页面的定位；按照页面含义填写例如main||list||detail||download||share||page1||pageN,不支持点(.)、下划线(_)
+      project: "base", //选填项:如果是官网模块则是必填;按照模块内容，填写固定的对应值;官网微社区base;同人站doujin;赛事match;故事站story;文化站history;粉丝站fans;爆料站coming;论坛bbs;皮肤skin;默认other;
+      autoClick: true, //是否自动上报button或者a标签的点击。选填项：默认false
+      autoAreaStay: true, //是否自动上报dom中填写dt-areaid的区域停留时长。选填项：默认false
+    };
+    if (typeof LOL_SEND_DATA_FN_AT == 'function') {
+      LOL_SEND_DATA_FN_AT();
+    }
+  </script>
+</body>
+
+</html>

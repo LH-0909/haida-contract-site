@@ -1,0 +1,33 @@
+/* 站点品牌：使用 D:\图片\logo 提供的电竞标志替换原 logo */
+#nav_top .logo{
+  background:url(/assets/logo/logo.png) no-repeat left center/contain !important;
+  width:128px !important;
+  height:69px !important;
+  min-width:0 !important;
+  padding:0 !important;
+  display:block !important;
+  box-sizing:border-box !important;
+}
+#nav_top .logo::before{
+  content:none !important;
+  display:none !important;
+}
+#nav_top .logo::after{
+  right:-14px !important;
+  left:auto !important;
+}
+#nav_top .logo .vlogo{
+  display:none !important;
+}
+@media (max-device-width:1024px){
+  #nav_top .logo{
+    width:142px !important;
+    height:77px !important;
+    background-size:contain !important;
+    background-position:left center !important;
+  }
+  #nav_top .logo::after{
+    right:-10px !important;
+    left:auto !important;
+  }
+}

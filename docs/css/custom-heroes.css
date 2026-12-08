@@ -1,0 +1,4 @@
+.custom-heroes .hero-img{width:760px;height:1013px;object-fit:contain;top:120px;left:50%;margin-left:-390px;box-shadow:0 24px 65px #090e1d66;}
+.custom-heroes .custom-hero-word{position:absolute;left:80px;top:120px;font-size:180px;font-weight:900;letter-spacing:20px;color:rgba(255,255,255,.09);writing-mode:vertical-rl;line-height:1.2;pointer-events:none;}
+.custom-heroes .hero-message .hero-name{font-size:76px;}
+@media(max-device-width:1024px){.custom-heroes .hero-img{width:540px;height:720px;top:240px;left:50%;margin-left:-270px;}.custom-heroes .custom-hero-word{left:35px;top:140px;font-size:100px;}.custom-heroes .hero-message .hero-name{font-size:60px;}}
