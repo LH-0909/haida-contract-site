@@ -1,0 +1,231 @@
+{
+  "reports": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "original": {
+        "height": 6316,
+        "sections": [
+          {
+            "name": "cont cont1",
+            "y": -1,
+            "height": 1005
+          },
+          {
+            "name": "cont cont2",
+            "y": 1003,
+            "height": 1268
+          },
+          {
+            "name": "cont cont3",
+            "y": 2270,
+            "height": 1309
+          },
+          {
+            "name": "cont cont4",
+            "y": 3578,
+            "height": 1123
+          },
+          {
+            "name": "cont cont5",
+            "y": 4700,
+            "height": 1231
+          }
+        ],
+        "title": "VALORANT《无畏契约》官方网站-腾讯游戏"
+      },
+      "local": {
+        "height": 6316,
+        "sections": [
+          {
+            "name": "cont cont1",
+            "y": -1,
+            "height": 1005
+          },
+          {
+            "name": "cont cont2",
+            "y": 1003,
+            "height": 1268
+          },
+          {
+            "name": "cont cont3",
+            "y": 2270,
+            "height": 1309
+          },
+          {
+            "name": "cont cont4",
+            "y": 3578,
+            "height": 1123
+          },
+          {
+            "name": "cont cont5",
+            "y": 4700,
+            "height": 1231
+          }
+        ],
+        "title": "VALORANT《无畏契约》官方网站-腾讯游戏"
+      },
+      "changedPixelsPercent": 0,
+      "meanMaximumChannelDifference": 0
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "original": {
+        "height": 4737,
+        "sections": [
+          {
+            "name": "cont cont1",
+            "y": -1,
+            "height": 1005
+          },
+          {
+            "name": "cont cont2",
+            "y": 1003,
+            "height": 1268
+          },
+          {
+            "name": "cont cont3",
+            "y": 2270,
+            "height": 1309
+          },
+          {
+            "name": "cont cont4",
+            "y": 3578,
+            "height": 1123
+          },
+          {
+            "name": "cont cont5",
+            "y": 4700,
+            "height": 1231
+          }
+        ],
+        "title": "VALORANT《无畏契约》官方网站-腾讯游戏"
+      },
+      "local": {
+        "height": 4737,
+        "sections": [
+          {
+            "name": "cont cont1",
+            "y": -1,
+            "height": 1005
+          },
+          {
+            "name": "cont cont2",
+            "y": 1003,
+            "height": 1268
+          },
+          {
+            "name": "cont cont3",
+            "y": 2270,
+            "height": 1309
+          },
+          {
+            "name": "cont cont4",
+            "y": 3578,
+            "height": 1123
+          },
+          {
+            "name": "cont cont5",
+            "y": 4700,
+            "height": 1231
+          }
+        ],
+        "title": "VALORANT《无畏契约》官方网站-腾讯游戏"
+      },
+      "changedPixelsPercent": 0,
+      "meanMaximumChannelDifference": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "original": {
+        "height": 1415,
+        "sections": [
+          {
+            "name": "cont cont1",
+            "y": 0,
+            "height": 1255
+          },
+          {
+            "name": "cont cont2",
+            "y": 1254,
+            "height": 2516
+          },
+          {
+            "name": "cont cont3",
+            "y": 3769,
+            "height": 1347
+          },
+          {
+            "name": "cont cont4",
+            "y": 5115,
+            "height": 954
+          },
+          {
+            "name": "cont cont5",
+            "y": 6068,
+            "height": 488
+          }
+        ],
+        "title": "VALORANT《无畏契约》官方网站-腾讯游戏"
+      },
+      "local": {
+        "height": 1415,
+        "sections": [
+          {
+            "name": "cont cont1",
+            "y": 0,
+            "height": 1255
+          },
+          {
+            "name": "cont cont2",
+            "y": 1254,
+            "height": 2516
+          },
+          {
+            "name": "cont cont3",
+            "y": 3769,
+            "height": 1347
+          },
+          {
+            "name": "cont cont4",
+            "y": 5115,
+            "height": 954
+          },
+          {
+            "name": "cont cont5",
+            "y": 6068,
+            "height": 488
+          }
+        ],
+        "title": "VALORANT《无畏契约》官方网站-腾讯游戏"
+      },
+      "changedPixelsPercent": 0.039798274395430794,
+      "meanMaximumChannelDifference": 0.3419188236723782
+    }
+  ],
+  "interactions": {
+    "navigationDropdown": true,
+    "heroCount": 90,
+    "heroSwitch": {
+      "before": "遐思",
+      "after": "遐思"
+    },
+    "weaponCount": 20,
+    "weaponSwitch": {
+      "before": "追猎",
+      "after": "追猎"
+    },
+    "mapSwitch": {
+      "before": "haven:隐世修所",
+      "after": "split:霓虹町"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "state": {
+    "title": "VALORANT《无畏契约》官方网站-腾讯游戏",
+    "height": 6316,
+    "nav": 7,
+    "hero": "遐思",
+    "weapon": "追猎",
+    "images": [
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg22.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg23.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg24.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg25.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg26.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg27.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg28.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg29.png",
+      "http://127.0.0.1:5173/mirror/game.gtimg.cn/images/val/ob/hero-textbg/hero-textbg30.png"
+    ],
+    "sections": [
+      {
+        "class": "cont cont1",
+        "y": -1,
+        "height": 1005
+      },
+      {
+        "class": "cont cont2",
+        "y": 1003,
+        "height": 1268
+      },
+      {
+        "class": "cont cont3",
+        "y": 2270,
+        "height": 1309
+      },
+      {
+        "class": "cont cont4",
+        "y": 3578,
+        "height": 1123
+      },
+      {
+        "class": "cont cont5",
+        "y": 4700,
+        "height": 1231
+      }
+    ]
+  },
+  "errors": [],
+  "failed": [],
+  "external": []
+}
