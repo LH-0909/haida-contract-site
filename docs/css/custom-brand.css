@@ -1,6 +1,6 @@
 /* 站点品牌：使用 D:\图片\logo 提供的电竞标志替换原 logo */
 #nav_top .logo{
-  background:url(../assets/logo/logo.png) no-repeat left center/contain !important;
+  background:url(../assets/logo/logo.webp) no-repeat left center/contain !important;
   width:128px !important;
   height:69px !important;
   min-width:0 !important;

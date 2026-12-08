@@ -1,13 +1,15 @@
 const fs=require('fs'),path=require('path');
 const root=__dirname,out=path.join(root,'docs');
-function copyDir(src,dst){
+function copyDir(src,dst,skip){
   fs.mkdirSync(dst,{recursive:true});
   for(const e of fs.readdirSync(src,{withFileTypes:true})){
     const s=path.join(src,e.name),d=path.join(dst,e.name);
-    if(e.isDirectory())copyDir(s,d);else fs.copyFileSync(s,d);
+    if(e.isDirectory())copyDir(s,d,skip);else if(!(skip&&skip.test(e.name)))fs.copyFileSync(s,d);
   }
 }
-['css','js','assets'].forEach(d=>copyDir(path.join(root,d),path.join(out,d)));
+fs.rmSync(path.join(out,'assets'),{recursive:true,force:true});
+['css','js'].forEach(d=>copyDir(path.join(root,d),path.join(out,d)));
+copyDir(path.join(root,'assets'),path.join(out,'assets'),/\.(png|jpe?g)$/i);
 let html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 if(!html.includes('static-data.js')){
   html=html.replace('<script src="./js/top.js"></script>','<script src="./js/top.js"></script>\n  <script src="./js/static-data.js"></script>');
