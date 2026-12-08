@@ -1,0 +1,99 @@
+/*
+*立即领取
+*/
+function receiveNow(){
+  if (!app.lock("joinTeam")) {
+      return;
+  }
+    var flow_1005355 = {
+      actId: '609271',
+      token: '5479e1',
+      sData: {
+      },
+      success: function(res){
+        $('#receiveNow').text(res.sMsg)
+        TGDialogS('diaGetaward');
+        $('#receive').attr("class","btn-get-dlaward gray");
+        $('#receives').text('已领取')
+      },
+      fail: function(res){
+            if(res.iRet == 101){
+              login();
+            } else {
+              $('#receiveNow').text(res.sMsg)
+              TGDialogS('diaGetaward');
+            }
+            console.log(res);
+      }
+    }
+    Milo.emit(flow_1005355);
+    app.unlock("joinTeam");
+}
+/*
+*查领取资格
+*/
+  function check(){
+    var flow_1007211 = {
+      actId: '609271',
+      token: '26c97b',
+      sData: {
+      },
+      success: function(res){
+          // $('#receive').attr("class","btn-get-dlaward gray");
+          // $('#receives').text('已领取')
+          console.log(res);
+      },
+      fail: function(res){
+            if(res.iRet == 101){
+                //todo 登录态失效，需要重新调登录方法 （开发自行实现）
+                login();
+            } else if (res.iRet == 1) {
+              $('#receive').attr("class","btn-get-dlaward gray");
+              $('#receives').text('已领取')
+            } else if (res.iRet == 2) {
+              $('#receive').attr("class","btn-get-dlaward gray");
+              $('#receives').text('请创角并登录游戏')
+              $('#receives').css({
+                'font-size': '18px'
+              })
+            }
+            console.log(res);
+      }
+    }
+    Milo.emit(flow_1007211);
+  }
+
+  const app = {
+    lockdata: {},
+    // 加锁
+    lock(key, timeout) {
+        if (this.lockdata[key]) {
+            this.logTrace("lock", `${key} false`);
+            return false;
+        }
+        if (!timeout) {
+            timeout = 5000;
+        }
+        this.lockdata[key] = setTimeout(() => {
+            delete this.lockdata[key];
+        }, timeout);
+        this.logTrace("lock", `${key} true`);
+        return true;
+    },
+    logTrace(func, data) {
+        if (data !== undefined) {
+            console.log(`[logTrace] ${func}`, data);
+        } else {
+            console.log(`[logTrace] ${func}`);
+        }
+    },
+    //解锁
+    unlock(key) {
+        this.logTrace("unlock", key);
+        const id = this.lockdata[key];
+        if (id) {
+            delete this.lockdata[key];
+            clearTimeout(id);
+        }
+    },
+};

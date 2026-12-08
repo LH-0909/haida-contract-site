@@ -1,0 +1,1 @@
+{"result":1001,"msg":"Cannot query field \"location\" on type \"Map\". Did you mean \"locations\"?","err_msg":"","req_id":"9e00e439-8a6d-43ad-8d51-d047f073c989"}

@@ -1,0 +1,794 @@
+@charset "UTF-8";
+.gray { -webkit-filter: grayscale(100%); -moz-filter: grayscale(100%); -ms-filter: grayscale(100%); -o-filter: grayscale(100%); filter: grayscale(100%); -webkit-filter: gray; filter: gray; -webkit-filter: progid:dximagetransform.microsoft.basicimage(grayscale=1); filter: progid:dximagetransform.microsoft.basicimage(grayscale=1); }
+
+.nogray { -webkit-filter: none; -moz-filter: none; -ms-filter: none; -o-filter: none; -webkit-filter: none; filter: none; }
+
+/* reset */
+html, body, div, p, ul, li, dl, dt, dd, em, i, span, a, img, input, h1, h2, h3, h4, h5 { margin: 0; padding: 0; }
+
+a, img, input { border: none; }
+
+body { font: 14px/1.75  -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
+
+a { text-decoration: none; }
+
+ul, li { list-style: none; }
+
+a, img { -webkit-touch-callout: none; }
+
+html, body { -webkit-user-select: none; user-select: none; background: #0c0704 !important; }
+
+#afooter { background-color: #0c0704; text-align: center; font-size: 16px; padding: 30px 0; z-index: 99; position: relative; }
+
+#afooter, #afooter a { color: #cccccc; text-decoration: none; }
+
+* { outline: none; }
+
+img[src=""], img:not([src]) { opacity: 0; }
+
+/* reset end */
+html { font-size: 50px; font-size: 13.33333333vw; }
+
+html, body { width: 100vw; overflow-x: hidden; }
+
+.wrap *, .wrap *::after, .wrap *::before { box-sizing: border-box; }
+
+.dia *, .dia *::after, .dia *::before { box-sizing: border-box; }
+
+.pc { display: none; }
+
+.wrapper { height: auto !important; }
+
+/* reset */
+html, body, div, p, ul, li, dl, dt, dd, em, i, span, a, img, input, h1, h2, h3, h4, h5 { margin: 0; padding: 0; }
+
+a, img, input { border: none; }
+
+body { font: 14px/1.75 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
+
+a { text-decoration: none; }
+
+ul, li { list-style: none; }
+
+a, img { -webkit-touch-callout: none; }
+
+html, body { -webkit-user-select: none; user-select: none; background: #ece8e1; }
+
+.html { background: #0c0704; }
+
+#afooter { background-color: #0c0704; text-align: center; font-size: 16px; padding: 30px 0; z-index: 99; position: relative; }
+
+#afooter, #afooter a { color: #cccccc; text-decoration: none; }
+
+* { outline: none; }
+
+img[src=""], img:not([src]) { opacity: 0; }
+
+/* reset end */
+html { font-size: 50px; font-size: 13.33333333vw; }
+
+html, body { width: 100vw; webkit-overflow-scrolling: touch; -webkit-text-size-adjust: none !important; -webkit-text-size-adjust: 100% !important; }
+
+.wrap *, .wrap *::after, .wrap *::before { box-sizing: border-box; }
+
+.dia *, .dia *::after, .dia *::before { box-sizing: border-box; }
+
+.pc { display: none; }
+
+.wrap { position: relative; line-height: 1.15; }
+
+.wrapper { position: relative; overflow: hidden; }
+
+.page-hero { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/page-hero-bg.jpg) no-repeat #ece8e1 0 0/100% auto; width: 100%; position: relative; padding-bottom: 120px; }
+
+.hero-cont1 { width: 100%; height: 993px; background-color: #0f1823; position: relative; z-index: 5; }
+
+.page-tab { position: absolute; top: 50px; left: 60px; z-index: 10; display: flex; }
+
+.page-tab .page-item { color: #8c968f; font-size: 20px; cursor: pointer; }
+
+.page-tab .page-item.on { color: #ff4655; font-weight: bold; }
+
+.page-tab .page-item:not(:first-child) { margin-left: 84px; }
+
+.hero-cont-box { width: 100%; height: 100%; padding-left: 32px; padding-top: 130px; }
+
+.hero-name-list { width: 100%; height: 105px; overflow: hidden; position: relative; }
+
+.hero-name-list .swiper-slide { width: max-content; }
+
+.hero-name-list .hero-name { display: flex; position: relative; }
+
+.hero-name-list .hero-name span { color: #ece8e1; font-size: 22px; font-family: 'DIN'; line-height: 30px; margin-top: 6px; }
+
+.hero-name-list .hero-name p { color: #ece8e1; font-size: 52px; font-weight: bold; }
+
+.hero-name-list .swiper-slide-active .hero-name span, .hero-name-list .swiper-slide-active .hero-name p { color: #ff4655; }
+
+.hero-name-list .swiper-slide-active .hero-name::after { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/hero-name-icon.png) no-repeat; width: 48px; height: 27px; position: absolute; top: 68px; left: 50%; transform: translateX(-50%); }
+
+.hero-img-box { width: 494px; height: 758px; position: absolute; left: 260px; top: 255px; pointer-events: none; }
+
+.hero-img-box img { position: absolute; top: 0; left: 0; width: auto; height: 100%; object-fit: cover; opacity: 0; }
+
+.hero-img-box img.ani { animation: leftOut 1 0.6s ease-in-out forwards; }
+
+.hero-img-box img.active { animation: leftIn 1 0.6s ease-in-out forwards; opacity: 0; }
+
+@keyframes leftIn { 0% { left: 26%;
+    opacity: 0; }
+  100% { left: 6%;
+    opacity: 1; } }
+
+@keyframes leftOut { 0% { left: 6%;
+    opacity: 1; }
+  100% { left: -14%;
+    opacity: 0; } }
+
+.hero-desc { width: 306px; color: #ece8e1; position: relative; margin-top: 110px; }
+
+.hero-desc .hero-name { font-size: 78px; font-weight: bold; margin-bottom: 30px; }
+
+.hero-desc span { display: block; color: #ece8e1; font-size: 24px; margin-bottom: 16px; }
+
+.hero-desc .hero-occupation { color: #ece8e1; font-size: 44px; font-weight: bold; display: flex; align-items: center; }
+
+.hero-desc .hero-occupation.hero-occupation1::after { background-image: url(https://game.gtimg.cn/images/val/ag_w/occupation1.svg); }
+
+.hero-desc .hero-occupation.hero-occupation2::after { background-image: url(https://game.gtimg.cn/images/val/ag_w/occupation2.svg); }
+
+.hero-desc .hero-occupation.hero-occupation3::after { background-image: url(https://game.gtimg.cn/images/val/ag_w/occupation3.svg); }
+
+.hero-desc .hero-occupation.hero-occupation4::after { background-image: url(https://game.gtimg.cn/images/val/ag_w/occupation4.svg); }
+
+.hero-occupation::after { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/main/occupation1.png) no-repeat 0 0/100% 100%; width: 36px; height: 36px; margin-left: 10px; }
+
+.hero-desc .hero-text { margin-top: 45px; }
+
+.hero-desc .hero-text p { color: #ece8e1; line-height: 1.5; font-size: 20px; text-align: justify; }
+
+.hero-desc .line-icon { display: block; width: 100%; height: 1px; background-color: #ece8e1; margin-top: 84px; position: relative; }
+
+.hero-desc .line-icon::after { content: ''; width: 8px; height: 8px; background-color: #ece8e1; position: absolute; left: 0; top: 47px; }
+
+@keyframes css3RightShow1 { 0% { margin-left: 100px;
+    opacity: 0; }
+  100% { margin-left: 0;
+    opacity: 1; } }
+
+@keyframes css3RightShow { 0% { transform: translateX(100px);
+    opacity: 0; }
+  100% { transform: translateX(0);
+    opacity: 1; } }
+
+@keyframes css3RightHide { 0% { transform: translateX(0);
+    opacity: 1; }
+  100% { transform: translateX(-100px);
+    opacity: 0; } }
+
+.hero-cont-box .hero-name-list, .hero-cont-box .hero-img-box, .hero-cont-box .hero-desc { opacity: 0; }
+
+.hero-cont-box .hero-img-box { animation-delay: 0.2s; }
+
+.hero-cont-box .hero-desc { animation-delay: 0.4s; }
+
+.hero-cont-box.active .hero-name-list, .hero-cont-box.active .hero-img-box, .hero-cont-box.active .hero-desc { animation: css3RightShow1 1 0.6s ease-in-out forwards; }
+
+.hero-desc .hero-name { animation: css3RightHide 1 0.6s ease-in-out forwards; opacity: 1; }
+
+.hero-desc .hero-location span { animation: css3RightHide 1 0.6s 0.1s ease-in-out forwards; opacity: 1; position: relative; }
+
+.hero-desc .hero-location p { animation: css3RightHide 1 0.6s 0.2s ease-in-out forwards; opacity: 1; position: relative; }
+
+.hero-desc .hero-text span { animation: css3RightHide 1 0.6s 0.3s ease-in-out forwards; opacity: 1; position: relative; }
+
+.hero-desc .hero-text p { animation: css3RightHide 1 0.6s 0.4s ease-in-out forwards; opacity: 1; position: relative; }
+
+.hero-desc .line-icon { animation: css3RightHide 1 0.6s 0.5s ease-in-out forwards; opacity: 1; position: relative; }
+
+.hero-desc.active .hero-name { animation: css3RightShow 1 0.6s ease-in-out forwards; opacity: 0; }
+
+.hero-desc.active .hero-location span { animation: css3RightShow 1 0.6s 0.1s ease-in-out forwards; opacity: 0; }
+
+.hero-desc.active .hero-location p { animation: css3RightShow 1 0.6s 0.2s ease-in-out forwards; opacity: 0; }
+
+.hero-desc.active .hero-text span { animation: css3RightShow 1 0.6s 0.3s ease-in-out forwards; opacity: 0; }
+
+.hero-desc.active .hero-text p { animation: css3RightShow 1 0.6s 0.4s ease-in-out forwards; opacity: 0; }
+
+.hero-desc.active .line-icon { animation: css3RightShow 1 0.6s 0.5s ease-in-out forwards; opacity: 0; }
+
+.hero-cont2 { height: 1142px; margin: 0 auto; padding-top: 118px; position: relative; }
+
+.hero-cont2 .title { color: #0f1823; font-size: 88px; font-weight: bold; }
+
+.hero-cont2 .cont-box { width: 686px; margin: 0 auto; display: flex; flex-direction: column; position: relative; z-index: 2; }
+
+.hero-cont2 .skill-panel { width: 100%; order: 1; }
+
+.hero-cont2 .skill-tab { width: 686px; display: flex; justify-content: space-between; margin-top: 52px; position: relative; }
+
+.hero-cont2 .skill-tab::before { content: ''; height: 1px; background-color: #a3a09b; width: 100%; position: absolute; left: 0; top: 50%; transform: translateY(-50%); }
+
+.hero-cont2 .skill-tab .skill-item { width: 142px; height: 142px; border: 1px solid #a6a39e; background-color: #ece8e1; display: flex; justify-content: center; align-items: center; cursor: pointer; position: relative; }
+
+.hero-cont2 .skill-tab .skill-item img { width: 80%; height: 80%; -webkit-filter: brightness(0); filter: brightness(0); opacity: 0.3; -webkit-transition: opacity .3s ease-out, -webkit-transform .3s ease-out; transition: opacity .3s ease-out, -webkit-transform .3s ease-out; transition: opacity .3s ease-out, transform .3s ease-out; transition: opacity .3s ease-out, transform .3s ease-out, -webkit-transform .3s ease-out; }
+
+.hero-cont2 .skill-tab .skill-item.on { border: 1px solid #0f1823; }
+
+.hero-cont2 .skill-tab .skill-item.on img { opacity: 1; }
+
+.skill-panel .skill-desc { margin-top: 30px; order: 0; padding-left: 20px; }
+
+.skill-desc .skill-heading { color: #343a36; font-size: 26px; font-weight: bold; }
+
+.skill-desc .skill-text { color: #7d867f; font-size: 24px; line-height: 1.375; text-align: justify; margin-top: 15px; position: relative; }
+
+.skill-desc .skill-text::before { content: ''; width: 4px; height: 4px; background-color: #7d867f; position: absolute; top: 15px; left: -20px; }
+
+.hero-cont2 .skill-demo { width: 686px; height: 389px; position: relative; margin-top: 18px; }
+
+.hero-cont2 .skill-demo::after { content: ''; width: 658px; height: 26px; background-color: #8b978f; position: absolute; right: 0; bottom: -26px; }
+
+.hero-cont2 .skill-demo img { width: 100%; height: 100%; object-fit: cover; }
+
+.hero-cont2 .skill-video { width: 692px; height: 389px; position: absolute; top: 0; left: 0; }
+
+.hero-cont3 { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/c3-bg.png) no-repeat 0 0/100% 100%; width: 100%; height: 498px; margin: 0 auto; position: relative; overflow: hidden; z-index: 5; }
+
+.hero-cont3 .title { display: inline-block; color: #ece8e1; font-size: 88px; font-weight: bold; margin-top: 28px; padding-left: 32px; }
+
+.hero-contract-cont { margin-top: 35px; position: relative; }
+
+.hero-contract-list { width: 100%; overflow: hidden; padding-left: 32px; }
+
+.hero-contract-list .swiper-slide { width: 209px; height: 272px; background-color: #ece8e1; }
+
+.scroll-tips { color: #ece8e1; font-size: 16px; position: absolute; left: 570px; top: -70px; display: flex; align-items: center; }
+
+.scroll-tips::before { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/scroll-icon.png) no-repeat 0 0/100% 100%; width: 9px; height: 14px; margin-right: 20px; animation: panningAnimate 1s infinite ease-in-out; -webkit-animation: panningAnimate 1s infinite ease-in-out; }
+
+.contract-item .contract-no { color: #ece8e1; font-size: 20px; font-weight: bold; text-align: center; padding-top: 12px; width: 39px; height: 59px; background-color: #8b978f; -webkit-clip-path: polygon(100% 0, 100% 33px, 13px 100%, 0 100%, 0 0); clip-path: polygon(100% 0, 100% 33px, 13px 100%, 0 100%, 0 0); position: absolute; left: -1px; top: -1px; }
+
+.contract-item .contract-img { max-width: 100%; max-height: 160px; position: absolute; left: 0; right: 0; margin: 0 auto; top: 0; object-fit: cover; transform: translateY(calc(-50% + 80px)); }
+
+.contract-item .contract-desc { width: 100%; position: absolute; bottom: 20px; text-align: center; }
+
+.contract-item .contract-desc .contract-name { color: #0f1823; font-size: 20px; font-weight: bold; }
+
+.contract-item .contract-desc .contract-exp { color: #8b978f; font-size: 18px; margin-top: 14px; }
+
+.contract-item .contract-desc .contract-exp span { font-family: 'DIN'; }
+
+.hero-cont4 { width: 686px; height: 960px; margin: 0 auto; position: relative; padding-top: 160px; }
+
+.hero-cont4 .title { display: inline-block; color: #0f1823; font-size: 88px; font-weight: bold; }
+
+.hero-cont4 .strategy-list { width: 100%; display: flex; justify-content: space-between; margin-top: 44px; }
+
+.hero-cont4 .strategy-list .strategy-item { width: 686px; height: 516px; position: relative; padding-top: 3px; display: none; }
+
+.hero-cont4 .strategy-list .strategy-item:nth-child(1) { display: block; }
+
+.hero-cont4 .strategy-list .strategy-item::before { content: ''; width: 100%; height: 100%; border: 1px solid #a6a39e; border-top: 3px solid #a6a39e; position: absolute; left: 0; top: 0; pointer-events: none; }
+
+.hero-cont4 .strategy-list .strategy-item::after { content: ''; width: 4px; height: 4px; background-color: #ff4655; position: absolute; bottom: 0; right: 0; pointer-events: none; }
+
+.strategy-item a { width: 100%; height: 100%; position: absolute; left: 0; top: 0; z-index: 2; }
+
+.strategy-item .img-box { width: 100%; height: 366px; }
+
+.strategy-item .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.strategy-item .strategy-info { width: 100%; height: 149px; display: flex; justify-content: space-between; align-items: flex-end; padding: 0 33px 34px; }
+
+.strategy-info .strategy-title { color: #0f1823; font-size: 40px; }
+
+.strategy-info .strategy-author { color: #8b978f; font-size: 26px; margin-top: 8px; }
+
+.strategy-info .view { color: #8b978f; font-size: 27px; font-family: 'DIN'; display: flex; align-items: center; }
+
+.strategy-info .view::before { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/view-icon.png) no-repeat 0 0/100% 100%; width: 19px; height: 12px; margin-right: 12px; transform: scale(1.4); }
+
+.hero-cont5 { width: 100%; height: 900px; margin: 0 auto; position: relative; }
+
+.hero-cont5 .title { display: inline-block; color: #0f1823; font-size: 88px; font-weight: bold; padding-left: 32px; }
+
+.hero-cont5 .relevant-list { width: 100%; overflow: hidden; margin-top: 86px; }
+
+.hero-cont5 .relevant-list .relevant-item { width: 686px; height: 630px; margin: 0 auto; position: relative; padding-top: 3px; background-color: #ece8e1; }
+
+.hero-cont5 .relevant-list .relevant-item::before { content: ''; width: 100%; height: 100%; border: 1px solid #a6a39e; border-top: 3px solid #a6a39e; position: absolute; left: 0; top: 0; pointer-events: none; }
+
+.hero-cont5 .relevant-list .relevant-item::after { content: ''; width: 4px; height: 4px; background-color: #ff4655; position: absolute; bottom: 0; right: 0; pointer-events: none; }
+
+.relevant-item a { width: 100%; height: 100%; position: absolute; left: 0; top: 0; z-index: 2; }
+
+.relevant-item .img-box { width: 100%; height: 385px; }
+
+.relevant-item .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.relevant-item .relevant-info { display: flex; padding-left: 10px; padding-top: 46px; }
+
+.relevant-info .item-no { color: #2b3239; font-size: 43px; font-family: 'DIN'; }
+
+.relevant-info .des { margin-left: 10px; }
+
+.relevant-info .des .time { color: #8b978f; font-size: 32px; }
+
+.relevant-info .des .heading { color: #69746d; font-size: 32px; margin-top: 5px; }
+
+.hero-cont5 .relevant-cont .swiper-pagination { position: absolute; top: 120px; left: 32px; width: auto; height: 10px; display: flex; align-items: center; }
+
+.hero-cont5 .relevant-cont .swiper-pagination li { width: 40px; height: 10px; border: 1px solid #c5c3be !important; margin-right: 6px !important; border-radius: 0 !important; opacity: 1 !important; background: none; }
+
+.hero-cont5 .relevant-cont .swiper-pagination .swiper-pagination-bullet-active { border-color: #ff4655 !important; background: #ff4655 !important; }
+
+.cut-off { width: 1px; height: 100%; background: #838686; position: absolute; z-index: 2; pointer-events: none; top: 0; left: 274px; }
+
+.heropage-bottom-nav { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/bottom-nav.png) no-repeat 0 0/100% 100%; width: 100%; height: 316px; position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); z-index: 99; transition: bottom 0.6s; }
+
+.heropage-bottom-nav.hide { bottom: -254px; }
+
+.heropage-bottom-nav .nav-switch { color: #ece8e1; font-size: 20px; display: flex; justify-content: center; align-items: center; padding-top: 5px; cursor: pointer; }
+
+.heropage-bottom-nav.hide .nav-switch .sp1 { display: none; }
+
+.heropage-bottom-nav .nav-switch .sp2 { display: none; }
+
+.heropage-bottom-nav.hide .nav-switch .sp2 { display: block; }
+
+.heropage-bottom-nav .nav-switch::before { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/nav-switch-icon.png) no-repeat 0 0/100% 100%; width: 20px; height: 11px; margin-right: 20px; transition: transform 0.6s; }
+
+.heropage-bottom-nav.hide .nav-switch::before { transform: rotate(180deg); }
+
+.heronav-swiper { width: 510px; height: 204px; margin: 0 auto; overflow: hidden; margin-top: 38px; }
+
+.heronav-swiper .swiper-slide { height: calc(100% / 2); display: flex; justify-content: center; align-items: center; }
+
+.heronav-swiper .heronav-img { width: 102px; height: 102px; display: flex; align-items: center; justify-content: center; }
+
+.heronav-swiper .heronav-img { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/heronav-bg.png) no-repeat 0 0/100% 100%; width: 94px; height: 94px; display: flex; align-items: flex-start; justify-content: center; padding: 2px; position: relative; cursor: pointer; overflow: hidden; }
+
+.heronav-swiper .heronav-item.on .heronav-img { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/heronav-bg2.png) no-repeat 0 0/100% 100%; }
+
+.heronav-swiper .heronav-item.on .heronav-img::after { content: ''; width: 102px; height: 102px; border: 2px solid #ffffff; box-sizing: border-box; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+
+.heronav-swiper .heronav-img img { width: 90px; height: auto; object-fit: cover; filter: brightness(0.6); }
+
+.heronav-swiper .heronav-item.on .heronav-img img { filter: brightness(1); }
+
+.heropage-bottom-nav .swiper-button-next:after, .heropage-bottom-nav .swiper-button-prev:after { content: 'none'; }
+
+.heropage-bottom-nav .swiper-button-prev { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/nav-icon2.png) no-repeat 0 0/100% 100%; width: 25px; height: 44px; left: 56px; margin-top: 0; }
+
+.heropage-bottom-nav .swiper-button-next { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/nav-icon2.png) no-repeat 0 0/100% 100%; width: 25px; height: 44px; transform: rotate(180deg); right: 56px; margin-top: 0; }
+
+.page-ordnance { position: relative; z-index: 5; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/page-ordnance-bg.jpg) #ece8e1 no-repeat 0 0/100% auto; }
+
+.page-ordnance .ordnance-cont1 { height: 1612px; background: #0f1823; padding-bottom: 37px; }
+
+.page-ordnance .page-nav { position: absolute; left: 32px; top: 50px; font-size: 35px; line-height: 42px; height: 42px; }
+
+.page-ordnance .page-nav a { color: #8c968f; margin-right: 80px; }
+
+.page-ordnance .page-nav a.active { font-weight: bold; color: #ff4655; }
+
+.page-ordnance .firearms { width: 100%; height: 100%; position: relative; }
+
+.page-ordnance .firearms .guns-type-nav { width: 686px; height: 71px; position: absolute; left: 32px; top: 130px; background: rgba(61, 119, 88, 0.6); border-bottom: 1px solid rgba(236, 232, 225, 0.5); font-size: 40px; color: #dae0de; line-height: 70px; font-weight: bold; padding: 0 28px; z-index: 10; display: flex; align-items: center; justify-content: space-between; }
+
+.page-ordnance .firearms .guns-type-nav.hide { background: none; border: none; }
+
+.page-ordnance .firearms .guns-type-nav.hide span { opacity: 0; }
+
+.page-ordnance .firearms .guns-type-nav.hide a { font-size: 0; width: 37px; height: 37px; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/close.svg) no-repeat 0 0/100% 100%; }
+
+.page-ordnance .firearms .guns-type-nav.hide a::after { display: none; }
+
+.page-ordnance .firearms .guns-type-nav.hide::before, .page-ordnance .firearms .guns-type-nav.hide::after { display: none; }
+
+.page-ordnance .firearms .guns-type-nav::before, .page-ordnance .firearms .guns-type-nav::after { content: ''; width: 7px; height: 1px; position: absolute; background: #ece8e1; left: 0; bottom: 0; }
+
+.page-ordnance .firearms .guns-type-nav::after { left: auto; right: 0px; }
+
+.page-ordnance .firearms .guns-type-nav a { color: #ece8e1; font-size: 22px; padding-right: 44px; position: relative; }
+
+.page-ordnance .firearms .guns-type-nav a::after { content: ''; width: 0; height: 0; border: 12px solid transparent; border-top-color: #ece8e1; position: absolute; right: 0; top: 28px; }
+
+@keyframes opacity { 0% { opacity: 0.3; }
+  100% { opacity: 1; } }
+
+.page-ordnance .firearms .firearms-swiper { width: 686px; height: 1358px; position: absolute; left: 32px; top: 130px; background: #3d454d; display: none; animation: opacity 1 0.6s forwards linear; }
+
+.page-ordnance .firearms .firearms-swiper .swiper-slide { width: 100%; height: auto; padding-bottom: 27px; }
+
+.page-ordnance .firearms .firearms-swiper .classify-name { width: 100%; height: 71px; background: rgba(61, 119, 88, 0.6); border-bottom: 1px solid rgba(236, 232, 225, 0.5); position: relative; font-size: 40px; color: #dae0de; line-height: 70px; font-weight: bold; padding-left: 28px; }
+
+.page-ordnance .firearms .firearms-swiper .classify-name::before, .page-ordnance .firearms .firearms-swiper .classify-name::after { content: ''; width: 7px; height: 1px; position: absolute; background: #ece8e1; left: 0; bottom: 0; }
+
+.page-ordnance .firearms .firearms-swiper .classify-name::after { left: auto; right: 0px; }
+
+.page-ordnance .firearms .firearms-swiper .guns { width: 665px; height: 279px; margin: 6px auto 0; background: rgba(255, 255, 255, 0.1); position: relative; }
+
+.page-ordnance .firearms .firearms-swiper .guns img { max-width: 100%; max-height: 100%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 0; filter: invert(0.8); -webkit-filter: invert(0.8); }
+
+.page-ordnance .firearms .firearms-swiper .guns .guns-name { font-size: 35px; color: #dae0de; line-height: 42px; position: absolute; left: 30px; bottom: 28px; }
+
+.page-ordnance .firearms .firearms-swiper .guns.active { background: rgba(71, 255, 191, 0.2); border: 3px solid #47ffbf; }
+
+.page-ordnance .firearms .swiper-pagination { position: absolute; left: 377px; top: 91px; font-size: 16px; color: #8c968f; line-height: 24px; display: none; }
+
+.page-ordnance .firearms .swiper-pagination p { margin-bottom: 24px; }
+
+.page-ordnance .firearms .swiper-pagination p.active { color: #ece8e1; font-weight: bold; }
+
+.page-ordnance .firearms .firearms-type { position: absolute; left: 68px; top: 55px; display: flex; align-items: center; }
+
+.page-ordnance .firearms .firearms-type p { width: 200px; font-size: 30px; color: #ece8e1; line-height: 32px; display: flex; align-items: center; margin-right: 40px; }
+
+.page-ordnance .firearms .firearms-type p i { margin-right: 12px; }
+
+.page-ordnance .firearms .firearms-type p .type-icon1 { width: 26px; height: 29px; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/icon1.svg) no-repeat 0 0/100% 100%; }
+
+.page-ordnance .firearms .firearms-type p .type-icon2 { width: 29px; height: 29px; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/icon2.svg) no-repeat 0 0/100% 100%; }
+
+.page-ordnance .firearms .firearms-title { position: absolute; top: 580px; left: 0px; right: 0; margin: 0 auto; text-align: center; font-size: 102px; color: #ece8e1; line-height: 102px; font-weight: bold; white-space: nowrap; padding-right: 40px; }
+
+.page-ordnance .firearms .firearms-title .price { white-space: nowrap; position: absolute; right: 68px; top: 100%; margin-top: 55px; font-size: 30px; color: #ece8e1; line-height: 32px; height: 32px; font-weight: normal; padding-left: 25px; }
+
+.page-ordnance .firearms .firearms-title .price::before { content: ''; width: 26px; height: 24px; position: absolute; top: 50%; left: 0; transform: translateY(-50%); background: url(https://game.gtimg.cn/images/val/ag_w/game-data/price.svg) no-repeat 0 0/100% 100%; }
+
+.page-ordnance .firearms .firearms-title .firearms-type-name { position: absolute; left: 0; top: 100%; width: 106.5px; height: 36.5px; line-height: 36px; text-align: center; font-size: 18px; font-weight: normal; }
+
+.page-ordnance .firearms .firearms-title .firearms-type-name > p { display: none; }
+
+.page-ordnance .firearms .firearms-img-box { top: 202px; left: 32px; width: 686px; height: 445px; position: absolute; display: flex; align-items: center; justify-content: center; }
+
+.page-ordnance .firearms .firearms-img-box img { max-width: 100%; max-height: 100%; }
+
+.page-ordnance .firearms .firearms-attribute { position: absolute; top: 803px; right: 32px; width: 686px; max-height: 770px; overflow-y: auto; overflow-x: hidden; }
+
+.page-ordnance .firearms .attribute-box { width: 686px; display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+
+.page-ordnance .firearms .attribute { background: rgba(255, 255, 255, 0.1); width: 222px; height: 130px; margin-bottom: 12px; }
+
+.page-ordnance .firearms .attribute .attribute-name { background: rgba(255, 255, 255, 0.1); height: 37px; font-size: 20px; color: #ece8e1; line-height: 37px; text-align: center; }
+
+.page-ordnance .firearms .attribute .attribute-data { padding-top: 3px; }
+
+.page-ordnance .firearms .attribute .attribute-data span { font-size: 20px; color: #ece8e1; line-height: 26px; text-align: center; display: block; }
+
+.page-ordnance .firearms .attribute .attribute-data .num { font-size: 36px; line-height: 44px; font-family: 'DIN'; }
+
+.page-ordnance .firearms .attribute .progress-line { width: 195px; height: 6px; margin: 8px auto 0; position: relative; background: #090e14; }
+
+.page-ordnance .firearms .attribute .progress { position: absolute; left: 0; top: 0; width: 0; height: 100%; background: #66c3a9; transition: width 0.3s linear; }
+
+.page-ordnance .firearms .harm-datum { margin-top: 42px; width: 100%; }
+
+.page-ordnance .firearms .harm-datum p { white-space: nowrap; margin-bottom: 8px; padding-left: 16px; }
+
+.page-ordnance .firearms .harm-datum p span { height: 52px; line-height: 52px; font-size: 22px; color: #ece8e1; text-align: center; display: inline-block; }
+
+.page-ordnance .firearms .harm-datum p > span { width: 180px; text-align: left; font-size: 20px; color: #66c3a9; }
+
+.page-ordnance .firearms .harm-datum p strong { display: inline-flex; width: 490px; }
+
+.page-ordnance .firearms .harm-datum p.harm-data { background: rgba(255, 255, 255, 0.1); }
+
+.page-ordnance .firearms .harm-datum p.harm-data strong span { font-family: 'DIN'; }
+
+.page-ordnance .firearms .harm-datum p.harm-title > span { font-size: 24px; color: #ece8e1; font-weight: bold; }
+
+.page-ordnance .firearms .harm-datum p.harm-title strong span { font-size: 20px; color: #8c968f; }
+
+.page-ordnance .firearms .guns-describe { margin-top: 50px; position: relative; width: 100%; padding-left: 16px; }
+
+.page-ordnance .firearms .guns-describe .guns-describe-title { font-size: 30px; color: #ece8e1; font-weight: bold; line-height: 36px; }
+
+.page-ordnance .firearms .guns-describe .guns-describe-text { width: 100%; font-size: 24px; line-height: 40px; color: #ece8e1; position: relative; padding-bottom: 20px; }
+
+.page-ordnance .firearms .guns-describe .guns-describe-text::before { content: ''; width: 4px; height: 4px; background: #8b978f; position: absolute; top: 18px; left: -16px; }
+
+.page-ordnance .firearms .firearms-img-box, .page-ordnance .firearms .firearms-title, .page-ordnance .firearms .firearms-attribute { opacity: 0; }
+
+.page-ordnance .ordnance-cont2 { position: fixed; left: 0; bottom: 0; z-index: 10; height: 234px; background: #a6a39e; width: 100%; transform: translateY(100%); transition: transform 0.3s linear; }
+
+.page-ordnance .ordnance-cont2.active { transform: translateY(0%); }
+
+.page-ordnance .ordnance-cont2.active .ordnance-cont2-title::before { transform: rotate(180deg) scale(0.9); }
+
+.page-ordnance .ordnance-cont2 .ordnance-cont2-title { background: #a6a39e; font-size: 20px; color: #ece8e1; line-height: 37px; height: 37px; position: absolute; top: -35px; left: 49%; transform: translateX(-50%); margin: 0 auto; width: 288px; display: flex; align-items: center; justify-content: center; clip-path: polygon(36px 0, calc(100% - 36px) 0, 100% 100%, 0 100%); }
+
+.page-ordnance .ordnance-cont2 .ordnance-cont2-title::before { content: ''; width: 32px; height: 19px; transform: rotate(0deg) scale(0.9); margin-right: 24px; background: url(https://game.gtimg.cn/images/val/ag_w/go-top.svg) no-repeat 0 0/100% 100%; }
+
+.page-ordnance .guns-skin-box { width: 592px; margin: 47px auto 0; }
+
+.page-ordnance .guns-skin-btn { position: absolute; top: 125px; width: 44px; height: 25px; transform: rotate(-90deg); background: url(https://game.gtimg.cn/images/val/ag_w/go-top.svg) no-repeat 0 0/100% 100%; }
+
+.page-ordnance .guns-skin-btn::after, .page-ordnance .guns-skin-btn::before { display: none; }
+
+.page-ordnance .guns-skin-btn.swiper-button-prev { left: 20px; }
+
+.page-ordnance .guns-skin-btn.swiper-button-next { right: 20px; transform: rotate(90deg) rotateY(180deg); }
+
+.page-ordnance .guns-skin { width: 273px; height: 138px; border: 1px solid #a6a39e; background: #ece8e1; margin-right: 15px; }
+
+.page-ordnance .guns-skin.swiper-slide-active { border-color: #6c6862; }
+
+.page-ordnance .guns-skin.swiper-slide-active .no { background: #0f1823; }
+
+.page-ordnance .guns-skin.swiper-slide-active .gun-name { color: #ece8e1; }
+
+.page-ordnance .guns-skin.swiper-slide-active::after { content: ''; width: 100%; height: 100%; position: absolute; top: 0; left: 0; z-index: 5; background: #ff4655; mix-blend-mode: multiply; }
+
+.page-ordnance .guns-skin .no { padding: 0 8px; min-width: 39px; height: 59px; background: #a6a39e; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 26px), calc(100% - 26px) 100%, 0 100%); font-size: 18px; color: #ece8e1; font-weight: bold; line-height: 40px; position: absolute; top: 0; left: 0; z-index: 10; }
+
+.page-ordnance .guns-skin .gun-img { max-width: 100%; max-height: 100%; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); transform: translate(-50%, -50%) scale(0.8); z-index: 0; }
+
+.page-ordnance .guns-skin .gun-name { z-index: 10; font-size: 20px; color: #0f1823; line-height: 20px; height: 20px; position: absolute; left: 24px; bottom: 22px; }
+
+.page-ordnance .ordnance-cont3 { width: 686px; margin: 96px auto 0; }
+
+.page-ordnance .ordnance-cont3 .ordnance-cont3-title { font-size: 88px; color: #0f1823; font-weight: bold; }
+
+.page-ordnance .strategy-list { width: 686px; display: flex; justify-content: space-between; margin: 46px auto 0; }
+
+.page-ordnance .strategy-list .strategy-item { width: 686px; height: 515px; position: relative; padding-top: 3px; }
+
+.page-ordnance .strategy-list .strategy-item:nth-child(2), .page-ordnance .strategy-list .strategy-item:nth-child(3) { display: none; }
+
+.page-ordnance .strategy-list .strategy-item::before { content: ''; width: 100%; height: 100%; border: 1px solid #a6a39e; border-top: 3px solid #a6a39e; position: absolute; left: 0; top: 0; pointer-events: none; }
+
+.page-ordnance .strategy-list .strategy-item::after { content: ''; width: 4px; height: 4px; background-color: #ff4655; position: absolute; bottom: 0; right: 0; pointer-events: none; }
+
+.page-ordnance .strategy-list .strategy-item a { width: 100%; height: 100%; position: absolute; left: 0; top: 0; z-index: 2; }
+
+.page-ordnance .strategy-list .strategy-item .img-box { width: 100%; height: 367px; }
+
+.page-ordnance .strategy-list .strategy-item .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.page-ordnance .strategy-list .strategy-item .strategy-info { width: 100%; height: 121px; display: flex; justify-content: space-between; align-items: flex-end; padding: 27px 25px 0px; }
+
+.page-ordnance .strategy-list .strategy-info .strategy-title { color: #0f1823; font-size: 40px; }
+
+.page-ordnance .strategy-list .strategy-info .strategy-author { color: #8b978f; font-size: 26px; margin-top: 8px; }
+
+.page-ordnance .strategy-list .strategy-info .view { color: #8b978f; font-size: 27px; font-family: 'DIN'; display: flex; align-items: center; }
+
+.page-ordnance .strategy-list .strategy-info .view::before { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/view-icon.png) no-repeat 0 0/100% 100%; width: 19px; height: 12px; margin-right: 6px; }
+
+.page-ordnance .ordnance-cont4 { width: 686px; margin: 200px auto 0; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant { width: 100%; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .relevant-title { font-size: 88px; line-height: 90px; color: #0f1923; font-weight: bold; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper { padding-top: 90px; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .swiper-slide { position: relative; width: 686px; height: 630px; border: 1px solid #c0beb9; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .swiper-slide::after { content: ''; width: 4px; height: 4px; background: #ff4654; position: absolute; right: 0; bottom: 0; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .ordnance-img { width: 100%; height: 385px; border-top: 3px solid #666561; object-fit: cover; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .ordnance-nub { letter-spacing: -3px; font-size: 26px; color: #2b3239; font-weight: bold; position: absolute; top: 434px; left: 10px; line-height: 26px; font-family: 'DIN'; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .ordnance-time { margin-top: 44px; margin-left: 70px; font-size: 32px; color: #8b978f; line-height: 40px; height: 40px; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .ordnance-caption { color: #69746d; font-size: 32px; line-height: 40px; margin-left: 70px; width: 585px; overflow: hidden; text-overflow: ellipsis; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; /*规定最多显示两�?*/ }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .swiper-pagination { position: absolute; top: 18px; left: 0; width: auto; height: 10px; display: flex; align-items: center; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .swiper-pagination li { width: 32px; height: 6px; border: 1px solid #c5c3be !important; margin-right: 6px !important; border-radius: 0 !important; opacity: 1 !important; background: none; }
+
+.page-ordnance .ordnance-cont4 .ordnance-relevant .swiper .swiper-pagination .swiper-pagination-bullet-active { border-color: #ff4655 !important; background: #ff4655 !important; }
+
+/* 地图�? */
+.page-map { position: relative; display: block; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/page-map-bg.jpg) no-repeat #ece8e1 0 0/100% 100%; width: 100%; display: block; overflow: hidden; }
+
+.page-map .page-tab { left: 32px; top: 30px; font-size: 35px; }
+
+.page-map .page-tab .page-item { font-size: 34px; }
+
+/* .page-map .map-cut-off { width: 1px; height: 100%; background: #838686; position: absolute; z-index: 2; pointer-events: none; top: 0; left: 232px; } */
+.page-map .map-page-icon1 { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-page-icon1.png) no-repeat 0 0/100% 100%; width: 619px; height: 301px; position: absolute; left: 232px; top: 479px; z-index: 2; pointer-events: none; }
+
+.map-cont1 { width: 100%; height: 1070px; position: relative; padding-bottom: 37px; overflow: hidden; }
+
+.map-cont1 .cont-mask { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/m/map-mask.png) no-repeat 0 0/100% 100%; width: 100%; height: 100%; position: absolute; left: 0; top: 0; pointer-events: none; z-index: 3; }
+
+.map-swiper { width: 100%; height: 100%; overflow: hidden; }
+
+.map-swiper .swiper-slide { position: relative; }
+
+.map-swiper .swiper-slide::after { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-mask2.png) no-repeat 0 0/100% 100%; width: 100%; height: 625px; position: absolute; left: 0; bottom: 0; pointer-events: none; }
+
+.map-swiper .swiper-slide img { width: 100%; height: 100%; object-fit: cover; object-position: bottom; }
+
+.map-swiper .swiper-slide .map-desc { position: absolute; width: 535px; left: 32px; top: 666px; z-index: 2; }
+
+.map-swiper .swiper-slide .map-desc .map-desc-name { color: #ece8e1; font-size: 88px; font-weight: bold; }
+
+.map-swiper .swiper-slide .map-desc .map-desc-text { color: #ece8e1; font-size: 16px; line-height: 1.875; margin-top: 40px; position: relative; padding-left: 30px; opacity: 0; }
+
+.map-swiper .swiper-slide .map-desc .map-desc-text::before { content: '//'; position: absolute; left: 0; top: 0; }
+
+.map-swiper .swiper-button-next:after, .map-swiper .swiper-button-prev:after { content: 'none'; }
+
+.map-swiper .swiper-button-prev { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn1.png) no-repeat 0 0/100% 100%; width: 111px; height: 74px; left: 32px; top: 427px; margin-top: 0; }
+
+.map-swiper .swiper-button-next { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn1.png) no-repeat 0 0/100% 100%; width: 111px; height: 74px; transform: rotate(180deg); right: 32px; top: 427px; margin-top: 0; }
+
+.map-swiper .swiper-pagination { position: absolute; top: 1011px; left: 430px; width: auto; height: 10px; display: flex; align-items: center; z-index: 999; }
+
+.map-swiper .swiper-pagination li { width: 64px; height: 6px; border: 1px solid #0f1923 !important; margin-right: 10px !important; border-radius: 0 !important; opacity: 1 !important; background: none; position: relative; }
+
+.map-swiper .swiper-pagination .swiper-pagination-bullet-active { border-color: #ff4655 !important; background: #ff4655 !important; }
+
+.map-swiper .swiper-pagination li span { font-size: 40px; line-height: 60px; font-family: 'DIN'; position: absolute; top: -60px; left: 50%; transform: translateX(-50%); opacity: 0; transition: opacity 0.2s linear; }
+
+.map-swiper .swiper-pagination .swiper-pagination-bullet-active span { color: #ff4655; opacity: 1; }
+
+.map-swiper2-box { width: 100%; height: 264px; position: absolute; bottom: 0; right: 0; z-index: 5; background-color: #a6a39e; padding: 48px 80px 0; }
+
+.map-swiper2-box.active { transition: bottom 0.6s; }
+
+.map-swiper2-box.hide { bottom: -264px; }
+
+.map-swiper2-box .map-swiper2-title { background: #a6a39e; font-size: 20px; color: #ece8e1; line-height: 37px; height: 37px; position: absolute; top: -35px; left: 49%; transform: translateX(-50%); margin: 0 auto; width: 288px; display: flex; align-items: center; justify-content: center; clip-path: polygon(36px 0, calc(100% - 36px) 0, 100% 100%, 0 100%); }
+
+.map-swiper2-box .map-swiper2-title::before { content: ''; width: 20px; height: 11px; margin-right: 24px; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/nav-switch-icon.png) no-repeat 0 0/100% 100%; transition: transform 0.6s; }
+
+.map-swiper2-box.hide .map-swiper2-title::before { transform: rotate(180deg); }
+
+.map-swiper2 { width: 100%; height: 100%; margin: 0 auto; overflow: hidden; position: relative; }
+
+.map-swiper2 .swiper-slide { width: 352px; height: 178px; position: relative; border: 1px solid #a6a39e; }
+
+.map-swiper2 .swiper-slide img { width: 100%; height: 100%; object-fit: cover; }
+
+.map-swiper2 .tag-num { width: 39px; height: 59px; background-color: #8b978f; position: absolute; color: #ece8e1; font-size: 20px; text-align: center; font-family: 'DIN'; padding-top: 13px; -webkit-clip-path: polygon(100% 0, 100% 33px, 13px 100%, 0 100%, 0 0); clip-path: polygon(100% 0, 100% 33px, 13px 100%, 0 100%, 0 0); z-index: 2; }
+
+.map-swiper2 .swiper-slide.swiper-slide-active .tag-num { color: #14202c; background-color: #ece8e1; }
+
+.map-swiper2 .swiper-slide.swiper-slide-active::before { content: ''; background-color: #d03e50; width: 100%; height: 100%; position: absolute; left: 0; top: 0; }
+
+.map-swiper2 .swiper-slide .view-pic { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-see-icon.png) no-repeat 0 0/100% 100%; width: 73px; height: 73px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; cursor: pointer; visibility: hidden; }
+
+.map-swiper2 .swiper-slide.swiper-slide-active .view-pic { visibility: visible; }
+
+.map-swiper2 .swiper-slide.swiper-slide-active img { mix-blend-mode: multiply; }
+
+.map-swiper2-box .swiper-button-next:after, .map-swiper2-box .swiper-button-prev:after { content: ''; display: none; }
+
+.map-swiper2-box .swiper-button-prev { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn3.png) no-repeat 0 0/100% 100%; width: 15px; height: 28px; left: 32px; top: 50%; transform: translateY(-50%); margin-top: 0; }
+
+.map-swiper2-box .swiper-button-next { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn3.png) no-repeat 0 0/100% 100%; width: 15px; height: 28px; right: 32px; top: 50%; margin-top: 0; transform: rotate(180deg) translateY(-50%); }
+
+.map-swiper2-box .swiper-button-next.swiper-button-disabled, .map-swiper2-box .swiper-button-prev.swiper-button-disabled { opacity: 1; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn2.png) no-repeat 0 0/100% 100%; }
+
+.map-cont2 { width: 686px; height: 1030px; margin: 0 auto; position: relative; padding-top: 206px; }
+
+.map-cont2 .title { display: inline-block; color: #0f1823; font-size: 88px; font-weight: bold; }
+
+.map-cont2 .strategy-list { width: 100%; display: flex; justify-content: space-between; margin-top: 44px; }
+
+.map-cont2 .strategy-list .strategy-item { width: 686px; height: 516px; position: relative; padding-top: 3px; display: none; }
+
+.map-cont2 .strategy-list .strategy-item:nth-child(1) { display: block; }
+
+.map-cont2 .strategy-list .strategy-item::before { content: ''; width: 100%; height: 100%; border: 1px solid #a6a39e; border-top: 3px solid #a6a39e; position: absolute; left: 0; top: 0; pointer-events: none; }
+
+.map-cont2 .strategy-list .strategy-item::after { content: ''; width: 4px; height: 4px; background-color: #ff4655; position: absolute; bottom: 0; right: 0; pointer-events: none; }
+
+.strategy-item a { width: 100%; height: 100%; position: absolute; left: 0; top: 0; z-index: 2; }
+
+.strategy-item .img-box { width: 100%; height: 366px; }
+
+.strategy-item .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.strategy-item .strategy-info { width: 100%; height: 149px; display: flex; justify-content: space-between; align-items: flex-end; padding: 0 33px 34px; }
+
+.strategy-info .strategy-title { color: #0f1823; font-size: 40px; }
+
+.strategy-info .strategy-author { color: #8b978f; font-size: 26px; margin-top: 8px; }
+
+.strategy-info .view { color: #8b978f; font-size: 27px; font-family: 'DIN'; display: flex; align-items: center; }
+
+.strategy-info .view::before { content: ''; background: url(https://game.gtimg.cn/images/val/ag_w/game-data/view-icon.png) no-repeat 0 0/100% 100%; width: 19px; height: 12px; margin-right: 12px; transform: scale(1.4); }
+
+.map-cont3 { width: 100%; height: 900px; margin: 0 auto; position: relative; }
+
+.map-cont3 .title { display: inline-block; color: #0f1823; font-size: 88px; font-weight: bold; padding-left: 32px; }
+
+.map-cont3 .map-relevant-list { width: 100%; overflow: hidden; margin-top: 86px; }
+
+.map-cont3 .map-relevant-list .relevant-item { width: 686px; height: 630px; margin: 0 auto; position: relative; padding-top: 3px; background-color: #ece8e1; }
+
+.map-cont3 .map-relevant-list .relevant-item::before { content: ''; width: 100%; height: 100%; border: 1px solid #a6a39e; border-top: 3px solid #a6a39e; position: absolute; left: 0; top: 0; pointer-events: none; }
+
+.map-cont3 .m-relevant-list .relevant-item::after { content: ''; width: 4px; height: 4px; background-color: #ff4655; position: absolute; bottom: 0; right: 0; pointer-events: none; }
+
+.relevant-item a { width: 100%; height: 100%; position: absolute; left: 0; top: 0; z-index: 2; }
+
+.relevant-item .img-box { width: 100%; height: 385px; }
+
+.relevant-item .img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.relevant-item .relevant-info { display: flex; padding-left: 10px; padding-top: 46px; }
+
+.relevant-info .item-no { color: #2b3239; font-size: 43px; font-family: 'DIN'; }
+
+.relevant-info .des { margin-left: 10px; }
+
+.relevant-info .des .time { color: #8b978f; font-size: 32px; }
+
+.relevant-info .des .heading { color: #69746d; font-size: 32px; margin-top: 5px; }
+
+.map-cont3 .relevant-cont .swiper-pagination { position: absolute; top: 120px; left: 32px; width: auto; height: 10px; display: flex; align-items: center; }
+
+.map-cont3 .relevant-cont .swiper-pagination li { width: 40px; height: 10px; border: 1px solid #c5c3be !important; margin-right: 6px !important; border-radius: 0 !important; opacity: 1 !important; background: none; }
+
+.map-cont3 .relevant-cont .swiper-pagination .swiper-pagination-bullet-active { border-color: #ff4655 !important; background: #ff4655 !important; }
+
+/* 地图弹窗 */
+.map-dialog { width: 100%; height: auto !important; }
+
+.map-dialog .dia-con { width: 100%; height: auto; background-color: #8b978f; position: relative; }
+
+.map-dialog .map-big-title { font-size: 0; position: absolute; -webkit-text-fill-color: transparent; -webkit-text-stroke-width: 2px; -webkit-text-stroke-color: #e1ded7; left: 232px; top: -40px; z-index: 1; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; opacity: 0.15; }
+
+.map-dialog .map-big-title span { font-size: 295px; letter-spacing: 0; display: block; line-height: 295px; text-transform: uppercase; z-index: 2; }
+
+.map-dialog .map-desc { width: 666px; margin: 0 auto; }
+
+.map-dialog .map-desc .map-info-name { color: #ece8e1; font-size: 71px; font-weight: bold; }
+
+.map-dialog .map-desc .map-info-text { color: #ece8e1; font-size: 26px; line-height: 1.7; margin-top: 25px; display: none; }
+
+.map-dialog .map-dia-swiper { width: 718px; height: 464px; margin-top: 20px; }
+
+.map-dialog .map-dia-swiper .swiper-slide { width: 670px; height: 376px; }
+
+.map-dialog .map-dia-swiper .swiper-slide img { width: 100%; height: 100%; object-fit: cover; }
+
+.map-dialog .dialog-close { right: 32px; top: 0; }
+
+.map-dia-swiper .swiper-button-next:after, .map-dia-swiper .swiper-button-prev:after { content: ''; display: none; }
+
+.map-dia-swiper .swiper-button-prev { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn3.png) no-repeat 0 0/100% 100%; width: 15px; height: 28px; left: 544px; top: unset; bottom: 0; margin-top: 0; transform: scale(1.2); }
+
+.map-dia-swiper .swiper-button-next { background: url(https://game.gtimg.cn/images/val/ag_w/game-data/map-switch-btn3.png) no-repeat 0 0/100% 100%; width: 15px; height: 28px; left: 666px; top: unset; bottom: 0; margin-top: 0; transform: rotate(180deg) scale(1.2); }
+
+.map-dia-swiper .swiper-button-next::before { content: ''; width: 4px; height: 4px; background-color: #14202c; position: absolute; left: 55px; top: 50%; transform: translateY(-50%); }
+
+
+.map-swiper2 .swiper-slide.competeMap::after{
+  content: '';
+  background: url(//game.gtimg.cn/images/val/ob/competeMap.png);
+  width: 98px;
+  height: 38px;
+  background-size: 100% 100%;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.map-swiper2 .swiper-slide[data-id="1"]::after,
+.map-swiper2 .swiper-slide[data-id="2"]::after,
+.map-swiper2 .swiper-slide[data-id="3"]::after,
+.map-swiper2 .swiper-slide[data-id="5"]::after,
+.map-swiper2 .swiper-slide[data-id="8"]::after,
+.map-swiper2 .swiper-slide[data-id="9"]::after,
+.map-swiper2 .swiper-slide[data-id="12"]::after{
+  content: '';
+  background: url(//game.gtimg.cn/images/val/ob/competeMap.png);
+  width: 98px;
+  height: 38px;
+  background-size: 100% 100%;
+  position: absolute;
+  right: 0;
+  top: 0;
+}

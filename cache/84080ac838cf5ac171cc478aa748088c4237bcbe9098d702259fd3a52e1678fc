@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta charset="gbk" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+  <meta content="源能封测版本，游戏下载，《无畏契约》国服官方网站，又名VALORANT、瓦罗兰特，是《英雄联盟》开发商拳头游戏开发、腾讯代理、风靡全球的PC端战术射击力作。" name="Description" />
+  <meta content="游戏下载,下载,源能封测版本,封测,版本,valorant,无畏契约,瓦罗兰特,瓦洛兰特,val,riot,VALORANT官网,特战英豪 " name="Keywords" />
+  <title>游戏下载-VALORANT《无畏契约》官方网站-腾讯游戏</title>
+  <link rel="stylesheet" href="./css/common.css">
+  <link rel="stylesheet" href="css/download.css" media="(min-device-width: 1025px)" charset="UTF-8">
+  <link rel="stylesheet" href="css/download-m.css" media="(max-device-width: 1024px)" charset="UTF-8">
+
+  <script>
+    //mode  移动端的适配方式 按需 传参  目前只有两种 px和rem
+    (function (win, doc, mode) {
+      var std = 750;
+      if (/(iPhone|iPad|iPod|iOS|Android|Windows Phone|BlackBerry|SymbianOS)/i.test(navigator.userAgent)) {
+        var h = document.getElementsByTagName("head")[0];
+        h.insertAdjacentHTML('beforeEnd', '<meta name="apple-mobile-web-app-capable" content="yes">');
+        h.insertAdjacentHTML('beforeEnd', '<meta name="apple-mobile-web-app-status-bar-style" content="black">');
+        h.insertAdjacentHTML('beforeEnd', '<meta name="format-detection" content="telephone=no">');
+        h.insertAdjacentHTML('beforeEnd',
+          '<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,minimal-ui" />'
+        );
+        if (mode == 'px') {
+          if (!win.addEventListener) return;
+          var html = document.documentElement;
+
+          function setFont () {
+            function adaptVP (a) {
+              function c () {
+                var c, d;
+                return b.uWidth = a.uWidth ? a.uWidth : 750, b.dWidth = a.dWidth ? a.dWidth : window
+                  .screen.width || window.screen.availWidth, b.ratio = window.devicePixelRatio ? window
+                    .devicePixelRatio : 1, b.userAgent = navigator.userAgent, b.bConsole = a.bConsole ? a
+                      .bConsole : !1, a.mode ? (b.mode = a.mode, void 0) : (c = b.userAgent.match(
+                        /Android/i), c && (b.mode = "android-2.2", d = b.userAgent.match(
+                          /Android\s(\d+.\d+)/i), d && (d = parseFloat(d[1])), 2.2 == d || 2.3 ==
+                            d ? b.mode = "android-2.2" : 4.4 > d ? b.mode = "android-dpi" : d >= 4.4 && (b
+                              .mode = b.dWidth > b.uWidth ? "android-dpi" : "android-scale")), void 0)
+              }
+
+              function d () {
+                var e, f, g, h, c = "",
+                  d = !1;
+                switch (b.mode) {
+                  case "apple":
+                    f = (window.screen.availWidth * b.ratio / b.uWidth) / b.ratio;
+                    c = "width=" + b.uWidth + ",initial-scale=" + f + ",minimum-scale=" + f +
+                      ",maximum-scale=" + f + ",user-scalable=no";
+                    break;
+                  case "android-2.2":
+                    a.dWidth || (b.dWidth = 2 == b.ratio ? 720 : 1.5 == b.ratio ? 480 : 1 == b.ratio ?
+                      375 : .75 == b.ratio ? 240 : 480), e = window.screen.width || window
+                        .screen.availWidth, 375 == e ? b.dWidth = b.ratio * e : 750 > e && (b.dWidth =
+                          e), b.mode = "android-dpi", d = !0;
+                  case "android-dpi":
+                    f = 160 * b.uWidth / b.dWidth * b.ratio, c = "target-densitydpi=" + f +
+                      ", width=" + b.uWidth + ", user-scalable=no", d && (b.mode = "android-2.2");
+                    break;
+                  case "android-scale":
+                    c = "width=" + b.uWidth + ", user-scalable=no"
+                }
+                g = document.querySelector("meta[name='viewport']") || document.createElement("meta"), g
+                  .name = "viewport", g.content = c, h = document.getElementsByTagName("head"), h
+                    .length > 0 && h[0].appendChild(g)
+              }
+
+              function e () {
+                var a = "";
+                for (key in b) a += key + ": " + b[key] + "; ";
+                alert(a)
+              }
+              if (a) {
+                var b = {
+                  uWidth: 0,
+                  dWidth: 0,
+                  ratio: 1,
+                  mode: "apple",
+                  userAgent: null,
+                  bConsole: !1
+                };
+                c(), d(), b.bConsole && e()
+              }
+            };
+            adaptVP({
+              uWidth: 750
+            });
+          }
+          win.addEventListener('resize', setFont, false)
+          setFont();
+        } else if (mode == 'rem') {
+          var docEl = doc.documentElement,
+            resizeEvt = 'orientationchange' in window ? 'orientationchange' : 'resize',
+            recalc = function () {
+              var clientWidth = docEl.clientWidth;
+              if (!clientWidth) return;
+              docEl.style.fontSize = 100 * (clientWidth / std) + 'px';
+            };
+          if (!doc.addEventListener) return;
+          recalc();
+          win.addEventListener(resizeEvt, recalc, false);
+          doc.addEventListener('DOMContentLoaded', recalc, false);
+        }
+      }
+    })(window, document, 'px');
+  </script>
+</head>
+
+<body>
+  <!--[if lt IE 9]>
+      <style>
+        .comm-head {
+          top: 40px;
+        }
+      </style>
+      <p class="chromeframe">
+        <span>您使用的IE浏览器版本过低，本站不再支持，</span>
+        <a href="//windows.microsoft.com/">升级您的IE浏览器</a>
+        <span>，或使用</span>
+        <a href="//www.google.cn/chrome/">Google Chrome</a><a>、</a
+        ><a href="//www.firefox.com.cn/download/">Firefox</a>
+        <span>等高级浏览器，将会得到更好的体验！</span>
+      </p>
+    <![endif]-->
+  <!--官网通用页头 start-->
+  <h1 class="hid">游戏下载</h1>
+  <div class="wrapper">
+    <div class="float-right-zm">
+      <div class="float-title">掌上无畏契约正式上线</div>
+      <div class="float-code-box float-code-box1">
+        <img src="//game.gtimg.cn/images/val/ob/float-zw-code.png" alt="">
+      </div>
+      <p class="float-text">下载掌上无畏契约APP</p>
+      <div class="float-tip">
+        <span class="sp1">查战绩  找搭子</span>
+        <span class="sp2">拿福利  看每日商店</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="kv">
+        <div class="kv-title">
+          <p class="p1"></p>
+          <p class="p2"></p>
+          <p class="p3"></p>
+        </div>
+      </div>
+      <div class="content">
+        <div class="cont cont1" dt-areaid="cont1">
+          <div class="main">
+            <div class="download-wrap">
+              <div class="download-row download-row1">
+                <div class="new_versions">
+                  <p>游戏版本</p>
+                  <span></span>
+                </div>
+                <div class="versions">
+                  <p>登录器版本</p>
+                  <span></span>
+                </div>
+                <div class="update">
+                  <p>更新时间</p>
+                  <span></span>
+                </div>
+              </div>
+              <div class="download-row download-row2">
+                <div class="download-btn-box">
+                  <a href="javascript:;" onclick="EASPTTSendClick('btn','download','下载游戏');" class="btn btn-download">
+                    <div class="tag"><span>送挂坠</span></div>
+                    <div class="btn-cent">
+                      <span class="btn-hover"></span>
+                      <span class="text"><i class="d-icon"></i>下载游戏</span>
+                      <span class="text2">（无畏契约官方登录器）</span>
+                    </div>
+                  </a>
+                </div>
+                <div class="select-btn">
+                  <div class="tag"><span>送挂坠</span></div>
+                  请使用电脑搜索【无畏契约】下载游戏
+                </div>
+              </div>
+              <div class="download-row download-row3">
+                <div class="btn-box-wrap">
+                  <a href="https://val.qq.com/newsdetails.html?docid=7934849607125037674&goback=news" target="_blank" class="update-tips" onclick="EASPTTSendClick('btn','update-tips','下载安装FAQ');">
+                    <span>下载安装FAQ</span>
+                  </a>
+                </div>
+              </div>
+              <div class="download-row download-row4">
+                <div class="left">
+                  <i class="icon"></i>新用户下载游戏，赠【贤者挂坠】
+                </div>
+                <a href="javascript:receiveNow();" onclick="EASPTTSendClick('btn','get-dlaward','领取下载奖励');" class="receive" id="receives">立即领取&gt;</a>
+              </div>
+            </div>
+            <div class="hline"></div>
+            <div class="new-user-fuli">
+              <a class="fuli-img-wrap" href="https://val.qq.com/act/a20250102NewUserGuide/" target="_blank" onclick="EASPTTSendClick('btn','go-new-user-guide','前往新手站');">
+                <div class="img">
+                  <div class="info"><em>》<b>前往新手站</b></em>，新人福利，立即领取<em>《</em></div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- <div class="depfile-cont">
+            <p class="t1"><i></i>游戏必备依赖文件下载</p>
+            <p class="t2">DirectX</p>
+            <a href="javascript:;" class="btn-download-depfile" onclick="EASPTTSendClick('btn','download-depfile','游戏必备依赖文件下载');">点击下载</a>
+          </div> -->
+          <!-- <div class="cont-line"></div> -->
+        </div>
+        <div class="cont cont-intr">
+          <div class="cont-line"></div>
+          <p class="font1">官方独立安装包 <!-- <i class="icon-top"></i> --></p>
+          <p class="font2">属于《无畏契约》自己的登录器！更独立轻量，更安全稳定</p>
+          <div class="dl-award">
+            <!-- 添加类名gray置灰按钮 -->
+            <!-- <a id="receive" href="javascript:receiveNow()" class="btn-get-dlaward" onclick="EASPTTSendClick('btn','get-dlaward','领取下载奖励');">
+              <span class="btn-text" id="receives">立即领取</span>
+              <span class="btn-square"><i></i></span>
+            </a> -->
+            <div class="only-m awards"></div>
+          </div>
+        </div>
+        <div class="cont cont-wegame">
+          <div class="cont-line"></div>
+          <div class="way-box">
+            <p class="font1">更多下载方式</p>
+            <a href="https://dldir1.qq.com/tgc/wegame/miniloader/WeGameMiniLoader.2001715.6.8.28.1531.2002023071001.exe" class="btn-wegame" onclick="EASPTTSendClick('btn','wegame','wegame下载器');">
+              <span>无畏契约<br>WeGame下载器</span>
+            </a>
+            <a href="javascript:TGDialogS('wegametips')" class="btn-wegame-m" onclick="EASPTTSendClick('btn','wegame','wegame下载器');">
+              <span>无畏契约<br>WeGame下载器</span>
+            </a>
+          </div>
+          <div class="cont-line"></div>
+        </div>
+        <div class="cont cont2" dt-areaid="cont2">
+          <div class="main">
+            <p class="font1">电脑配置需求</p>
+            <div class="config-box">
+              <div class="config-table">
+                <table>
+                  <tr>
+                    <td class="no-border"><i class="config-icon"></i></td>
+                    <td class="t1">最低配置</td>
+                    <td class="t2">推荐配置</td>
+                    <td class="t3">高等配置</td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">CPU</td>
+                    <td>
+                      <p>Intel：i3-540</p>
+                      <p>AMD：Athlon 200GE</p>
+                    </td>
+                    <td>
+                      <p>Intel：i3-4150</p>
+                      <p>AMD：Ryzen 3 1200</p>
+                    </td>
+                    <td>
+                      <p>Intel：i5-9400F 2.90GHz</p>
+                      <p>AMD：Ryzen 5 2600X</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">GPU</td>
+                    <td>
+                      <p>Intel：Intel HD 4000</p>
+                      <p>AMD：Radeon R5 200</p>
+                    </td>
+                    <td>
+                      <p>Nvidia：GeForce GT730</p>
+                      <p>AMD：Radeon R7 240</p>
+                    </td>
+                    <td>
+                      <p>Nvidia：GTX 1050 Ti</p>
+                      <p>AMD：Radeon R7 370</p>
+                      <p>Intel：Arc A310</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">显存</td>
+                    <td>
+                      <p>1GB</p>
+                    </td>
+                    <td>
+                      <p>2GB</p>
+                    </td>
+                    <td>
+                      <p>4GB</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">操作系统版本</td>
+                    <td>
+                      <p>Win10、11</p>
+                    </td>
+                    <td>
+                      <p>Win10、11</p>
+                    </td>
+                    <td>
+                      <p>Win10、11</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">操作系统架构</td>
+                    <td>
+                      <p>64位</p>
+                    </td>
+                    <td>
+                      <p>64位</p>
+                    </td>
+                    <td>
+                      <p>64位</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">内存</td>
+                    <td>
+                      <p>4GB</p>
+                    </td>
+                    <td>
+                      <p>8GB</p>
+                    </td>
+                    <td>
+                      <p>16GB</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">推荐分辨率</td>
+                    <td>
+                      <p>1024X768</p>
+                    </td>
+                    <td>
+                      <p>1920X1080</p>
+                    </td>
+                    <td>
+                      <p>2560X1440</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="no-border">其他需求</td>
+                    <td colspan="3">
+                      <p style="justify-content: center;">CPU需要支持SSE4.2指令集 或 打开AVX Support设置		</p>
+                    </td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="scorll-tips h5">滑动查看更多</div>
+          <i class="point-icon h5"></i>
+        </div>
+      </div>
+      <div class="cut-off cut-off1 pc"></div>
+      <div class="page-icon pc"></div>
+      <!-- footer -->
+      <div id="common-footer"></div>
+      <!-- footer -->
+    </div>
+  </div>
+
+  <div class="wegametips" id="wegametips" style="display: none;">
+    <div class="dia-con">
+      <p class="p1">温馨提示</p>
+      <p class="p2">请在WeGame搜索【无畏契约】<br>下载游戏</p>
+      <a href="javascript:closeDialog();" class="btn-confirm">了解</a>
+    </div>
+    <a href="javascript:closeDialog();" class="btn-close"></a>
+  </div>
+
+  <!-- 领取奖励提示弹窗 -->
+  <div class="dialog dia-getaward" id="diaGetaward">
+    <div class="dia-con">
+      <p class="text" id="receiveNow">领取成功</p>
+    </div>
+    <a class="dialog-close" href="javascript:closeDialog();" onclick="LOLSendClickAT('btn','btn-close','关闭')"></a>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="./js/top.js"></script>
+  <script src="//game.gtimg.cn/images/js/milo-next/latest/milo.gbk.js"></script>
+  <script src="./js/act.js" charset="UTF-8"></script>
+  <script>
+    window.Milo.checkLogin({
+      iUseQQConnect: true, // 如果当前活动使用的互联登录,请将改参数设置true
+      success: function (response) {
+        console.log('已登录', response);
+        check();
+      },
+      fail: function (error) {
+        console.error('未登录', error);
+      }
+    });
+    if (!/(iPhone|iPad|iPod|iOS|Android|Windows Phone|BlackBerry|SymbianOS)/i.test(navigator.userAgent)) {
+      document.querySelector('.wrapper').style.height = document.getElementsByClassName('wrap')[0].offsetHeight * window
+        .innerWidth / 1920 + 'px';
+      document.documentElement.style.setProperty('--scale', window.innerWidth / 1920);
+      $(window).on('load resize', function () {
+        document.querySelector('.wrapper').style.height = document.getElementsByClassName('wrap')[0].offsetHeight *
+          window.innerWidth / 1920 + 'px';
+        document.documentElement.style.setProperty('--scale', window.innerWidth / 1920);
+      })
+    }
+
+    // 上报
+    function EASPTTSendClick(l, b, n) {
+        LOLSendClickAT(l, b, n);
+        EAS.SendClick({
+          e_c: 'val.a20230708aclos.' + l + b,
+          c_t: 4
+        });
+    }
+
+    $.get("https://api.val.qq.com/go/agame/resource/kv?key=aclos_download_center", function (data, status) {
+      if (status == 'success') {
+        var res;
+        try {
+          res = JSON.parse(data);
+        } catch (error) { }
+        if (res && res.aclos_download_center) {
+          var temp = res.aclos_download_center;
+          setDL(temp.verName, res.game_version, temp.verNum, temp.verDate, temp.verUrl);
+        }
+      }
+    });
+
+
+    /**
+     * 配置下载链接
+     */
+    function setDL (sText, sGameVersion, sVersion, sDate, sUrl) {
+      $('.wrap .kv .kv-title .p1').text(sText);
+      $('.cont1 .main .new_versions span').text(sGameVersion);
+      $('.cont1 .main .versions span').text(sVersion);
+      $('.cont1 .main .update span').text(sDate);
+      $('.cont1 .main .btn-download').attr('href', sUrl);
+    }
+
+    // 拉取下载链接
+
+    window.screenHeight = window.innerHeight || document.documentElementElement || document.body.clientHeight; //屏幕可视高度
+    $(window).on('scroll', function () {
+      // 掌瓦二维码判断显示
+      var stop = $('.cont1')[0].getBoundingClientRect().top
+      if (stop < window.screenHeight * 0.5) {
+        $('.float-right-zm').addClass('showTop');
+      } else {
+        $('.float-right-zm').removeClass('showTop');
+      }
+    })
+  </script>
+  <script src="//game.gtimg.cn/images/js/plugin/report/atReport.js" charset="UTF-8"></script>
+  <script>
+    if (typeof (pgvMain) == 'function') pgvMain(); //千万不能忘记！
+    var setSite = {
+      siteType: "os", //必填项:"os"代表是官网，如果不是，则填写actName例如a20160701xxx
+      pageType: "download", //必填项:本页面的定位；按照页面含义填写例如main||list||detail||download||share||page1||pageN,不支持点(.)、下划线(_)
+      project: "base", //选填项:如果是官网模块则是必填;按照模块内容，填写固定的对应值;官网微社区base;同人站doujin;赛事match;故事站story;文化站history;粉丝站fans;爆料站coming;论坛bbs;皮肤skin;默认other;
+      autoClick: true, //是否自动上报button或者a标签的点击。选填项：默认false
+      autoAreaStay: true, //是否自动上报dom中填写dt-areaid的区域停留时长。选填项：默认false
+    };
+    if (typeof LOL_SEND_DATA_FN_AT == 'function') {
+      LOL_SEND_DATA_FN_AT();
+    }
+  </script>
+</body>
+
+</html>

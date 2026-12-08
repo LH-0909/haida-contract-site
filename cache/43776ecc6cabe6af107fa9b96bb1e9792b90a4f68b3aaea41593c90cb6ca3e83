@@ -1,0 +1,1091 @@
+@font-face {
+  font-family: 'dinm';
+  src: url(//game.gtimg.cn/images/val/ag_w/download/dm.ttf);
+}
+.gray {
+  -webkit-filter: grayscale(100%);
+  -moz-filter: grayscale(100%);
+  -ms-filter: grayscale(100%);
+  -o-filter: grayscale(100%);
+  filter: grayscale(100%);
+  -webkit-filter: gray;
+  filter: gray;
+  -webkit-filter: progid:dximagetransform.microsoft.basicimage(grayscale=1);
+  filter: progid:dximagetransform.microsoft.basicimage(grayscale=1);
+}
+
+.only-pc {
+  display: none;
+}
+
+/* reset */
+html,
+body,
+div,
+p,
+ul,
+li,
+dl,
+dt,
+dd,
+em,
+i,
+span,
+a,
+img,
+input,
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0;
+  padding: 0;
+}
+
+a,
+img,
+input {
+  border: none;
+}
+
+body {
+  font: 14px/1.75 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+a,
+img {
+  -webkit-touch-callout: none;
+}
+
+html,
+body {
+  -webkit-user-select: none;
+  user-select: none;
+  background: #000;
+}
+
+#afooter {
+  background-color: #0c0704;
+  text-align: center;
+  font-size: 16px;
+  padding: 30px 0;
+  z-index: 99;
+  position: relative;
+}
+
+#afooter,
+#afooter a {
+  color: #cccccc;
+  text-decoration: none;
+}
+
+* {
+  outline: none;
+}
+
+img[src=""],
+img:not([src]) {
+  opacity: 0;
+}
+
+/* reset end */
+html {
+  font-size: 50px;
+  font-size: 13.33333333vw;
+}
+
+html,
+body {
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.wrap *,
+.wrap *::after,
+.wrap *::before {
+  box-sizing: border-box;
+}
+
+.dia *,
+.dia *::after,
+.dia *::before {
+  box-sizing: border-box;
+}
+
+.pc {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.wrap {
+  background-color: #ece8e1;
+}
+
+.kv {
+  background: url(//game.gtimg.cn/images/val/ag_w/download/download-kv-m20260819.jpg) no-repeat 0 0/100% 100%;
+  width: 100%;
+  height: 431px;
+  overflow: hidden;
+}
+
+.content {
+  width: 100%;
+  position: relative;
+  padding-bottom: 100px;
+}
+
+.cont {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.kv-title {
+  margin-top: 186px;
+  margin-left: 32px;
+  display: none;
+}
+
+.kv-title .p1 {
+  color: #ece8e1;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.kv-title .p2 {
+  color: #ece8e1;
+  font-size: 81px;
+  font-weight: 700;
+  line-height: 1;
+  margin-top: 20px;
+}
+
+.kv-title .p3{
+  color: #ff4655;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.cut-off {
+  width: 1px;
+  height: 100%;
+  background: #838686;
+  position: absolute;
+  z-index: 99;
+  pointer-events: none;
+  top: 0;
+  left: 332px;
+}
+
+
+.cont1 {
+  padding-top: 50px;
+}
+
+.cont1 .main {
+  width: 685px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.cont1 .versions p,.cont1 .update p,.cont1 .new_versions p {
+  color: #0f1923;
+  font-size: 16px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.cont1 .update p{
+  color: #69746d;
+}
+
+.cont1 .versions p::before,.cont1 .update p::before,.cont1 .new_versions p::before {
+  content: '//';
+  color: #737977;
+  font-weight: 700;
+  margin-right: 14px;
+}
+
+.cont1 .versions span,.cont1 .update span,.cont1 .new_versions span {
+  color: #0f1923;
+  font-size: 30px;
+  font-family: 'dinm';
+  line-height: 1;
+  display: block;
+  margin-top: 18px;
+  padding-left: 20px;
+}
+
+.cont1 .update span{
+  color: #999999;
+}
+
+.download-btn-box{
+  display: none;
+}
+
+.download-btn-box .btn-download {
+  width: 502px;
+  margin: 0;
+}
+
+.download-btn-box .btn-download::before,
+.download-btn-box .btn-download::after {
+  height: 50px;
+}
+
+.download-btn-box .btn-download .btn-cent {
+  width: 485px;
+  height: 97px;
+}
+
+.download-btn-box .btn-download .text {
+  line-height: 97px;
+  font-size: 30px;
+
+}
+
+.download-btn-box .btn-download .d-icon{
+  background: url(https://game.gtimg.cn/images/val/ag_w/download/btn-download-icon.png) no-repeat 0 0/100% 100%;
+  width: 36px;
+  height: 24px;
+  margin-right: 30px;
+  transform: translateY(2px);
+  display: inline-block;
+}
+
+
+.cont-line {
+  width: 718px;
+  height: 1px;
+  background-color: #8b978f;
+  margin-top: 68px;
+  margin-left: 32px;
+  position: relative;
+  pointer-events: none;
+}
+
+.cont-line::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  background-color: #8b978f;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+.cont2 {
+  /* margin-top: 88px; */
+}
+
+.cont2 .main {
+  width: 100%;
+  overflow-x: scroll;
+  padding-left: 32px;
+}
+
+
+.cont2 .main .config-box {
+  width: max-content;
+  display: flex;
+  padding-right: 32px;
+}
+
+.config-icon {
+  background: url(https://game.gtimg.cn/images/val/ag_w/download/con-icon2.png) no-repeat 0 0/100% 100%;
+  width: 85px;
+  height: 56px;
+  display: block;
+}
+
+.config-table table {
+  box-sizing: border-box;
+  border: 1px solid #768079;
+  border-collapse: collapse;
+}
+
+.config-table p {
+  color: #69746d;
+  font-size: 20px;
+  line-height: 1.25;
+  position: relative;
+  display: flex;
+}
+
+.config-table p::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  background-color: #8b978f;
+  margin-right: 12px;
+  margin-top: 10px;
+}
+
+
+.config-table tr td {
+  width: 300px;
+  padding-left: 30px;
+  border: 1px solid #768079;
+}
+
+.config-table tr td.no-border {
+  width: 192px;
+  color: #383e3a;
+  font-size: 22px;
+  padding-left: 14px;
+  font-weight: 700;
+  position: relative;
+}
+
+.config-table tr:first-child td.no-border {
+  background-color: #12212f;
+}
+
+.config-table tr:not(:first-child) td.no-border::before {
+  content: '//';
+  color: #7c817e;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+.config-table .t1,
+.config-table .t2 {
+  color: #ece8e1;
+  font-size: 22px;
+  font-weight: 700;
+  background-color: #12212f;
+}
+
+.config-table .t3 {
+  color: #ece8e1;
+  font-size: 22px;
+  font-weight: 700;
+  background-color: #ff4655;
+}
+
+.config-table tr {
+  height: 87px;
+}
+
+
+.scorll-tips {
+  color: #ff4454;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 32px;
+  margin-top: 25px;
+}
+
+.scorll-tips::after{
+  content: '';
+  background: url(https://game.gtimg.cn/images/val/ag_w/download/dowmload-page-icon.png) no-repeat 0 0/100% 100%;
+  width: 31px;
+  height: 20px;
+  margin-left: 8px;
+}
+
+.point-icon{
+  background-color: #ff4454;
+  width: 5px;
+  height: 6px;
+  display: block;
+  margin-left: 32px;
+}
+
+.btn {
+  display: block;
+  width: 312px;
+  margin: 36px auto 0;
+  position: relative;
+  z-index: 20
+}
+
+.btn .text {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ece8e1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  line-height: 62px;
+  text-align: center;
+  position: relative;
+  z-index: 4
+}
+
+.btn .text::after {
+  content: "";
+  width: 6px;
+  height: 5px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  background-color: #ff4655;
+  -webkit-transition: background-color .3s ease-in-out;
+  -o-transition: background-color .3s ease-in-out;
+  transition: background-color .3s ease-in-out
+}
+
+.btn .btn-cent {
+  width: 296px;
+  height: 62px;
+  margin: 0 auto 0;
+  overflow: hidden;
+  position: relative
+}
+
+.btn .btn-cent::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #ff4655;
+  z-index: 1
+}
+
+.btn .btn-cent .btn-hover {
+  position: absolute;
+  left: -10px;
+  top: 0;
+  width: 120%;
+  height: 100%;
+  background-color: #ff4655;
+  z-index: 2;
+  -webkit-transition: -webkit-transform .3s ease-in-out;
+  transition: -webkit-transform .3s ease-in-out;
+  -o-transition: transform .3s ease-in-out;
+  transition: transform .3s ease-in-out;
+  transition: transform .3s ease-in-out, -webkit-transform .3s ease-in-out;
+  -webkit-transform: skew(-10deg) translateX(-100%);
+  -ms-transform: skew(-10deg) translateX(-100%);
+  transform: skew(-10deg) translateX(-100%)
+}
+
+.btn::before {
+  content: "";
+  width: 100%;
+  height: 50px;
+  border: 1px solid #908d87;
+  border-bottom: none;
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%)
+}
+
+.btn::after {
+  content: "";
+  width: 100%;
+  height: 50px;
+  border:1px solid #908d87;
+  border-top: none;
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  transform: translateX(-50%)
+}
+
+.depfile-cont{
+  width: 686px;
+  height: 81px;
+  margin: 0 auto;
+  background-color: #d9d8d1;
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-top: 44px;
+}
+
+.depfile-cont .t1{
+  color: #12212f;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  margin-left: 32px;
+}
+
+.depfile-cont .t1 i{
+  background: url(https://game.gtimg.cn/images/val/ag_w/download/file-icon.png) no-repeat;
+  width: 22px;
+  height: 18px;
+  display: inline-block;
+  margin-right: 22px;
+}
+
+.depfile-cont .t2{
+  color: #12212f;
+  font-size: 24px;
+  margin-left: 18px;
+}
+
+.depfile-cont .btn-download-depfile{
+  width: 215px;
+  height: 81px;
+  position: absolute;
+  right: 0;
+  background-color: #12212f;
+  text-align: center;
+  font-size: 24px;
+  color: #ece8e1;
+  line-height: 81px;
+}
+
+#downloadTips{
+  width: 600px;
+  height: 300px;
+}
+
+.btn-get{
+  width: 688px;
+  height: 495px;
+  background: url(//game.gtimg.cn/images/val/ag_w/download/sticker-m.png) no-repeat;
+  display: block;
+  margin-bottom: 5px;
+  padding-left: 390px;
+  padding-top: 140px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.getaward a>p{
+  text-align: center;
+}
+
+.getaward .font1{
+  color: #ece8e1;
+  font-size: 25px;
+  line-height: 40px;
+  width: 78px;
+  height: 40px;
+  border: 1px solid #fff;
+  border-radius: 2px;
+  box-sizing: border-box;
+  text-align: center;
+  margin: 0 0 12px 112px;
+}
+
+.getaward .font2{
+  color: #ff4655;
+  font-size: 45px;
+  font-weight: bold;
+  padding: 0 0 12px 0;
+  line-height: 45px;
+}
+
+.getaward .font3{
+  color: #ece8e1;
+  font-size: 33px;
+  font-weight: bold;
+  line-height: 36px;
+  text-align: center;
+  position: relative;
+  left: -6px;
+}
+
+.download-wrap{
+  width: 686px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
+
+.download-wrap .versions,.download-wrap .update,.new_versions{
+  width: 33.3%;
+  padding: 36px 0 0 0;
+  box-sizing: border-box;
+  height: 124px;
+}
+
+.get-rule{
+  width: 100%;
+  height: 62px;
+  font-size: 26px;
+  color: #0f1923;
+  line-height: 62px;
+  text-align: center;
+  margin-top: -80px;
+}
+
+.select-btn{
+  position: relative;
+  width: 686px;
+  height: 128px;
+  background-color: #ff4655;
+  font-size: 30px;
+  text-align: center;
+  line-height: 128px;
+  color: #ece8e1;
+  font-weight: bold;
+}
+
+.select-btn .tag {
+  position: absolute;
+  top: -11px;
+  right: -6px;
+  width: 139px;
+  height: 140px;
+  background-image: url(https://game.gtimg.cn/images/val/ag_w/download/download-btn-tag.png);
+  font-weight: bold;
+  color: #574618;
+  font-size: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.select-btn .tag span {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: -7px;
+  right: -18px;
+  transform: rotate(45deg);
+  text-align: center;
+}
+
+
+.update-tips{
+  width: 686px;
+  height: 80px;
+  background-color: #d9d8d1;
+  color: #12212f;
+  font-size: 24px;
+  line-height: 80px;
+  text-align: center;
+  margin-top: 45px;
+}
+
+.update-tips span{
+  border-bottom: 2px solid #12212f;
+  padding-bottom: 2px;
+}
+
+/* cont-intr */
+.cont-intr .font1{
+  font-weight: bold;
+  font-size: 40px;
+  color: #12212f;
+  line-height: 40px;
+  padding: 50px 0 20px;
+}
+
+.cont-intr .font2{
+  color: #69746d;
+  font-size: 26px;
+  line-height: 26px;
+  padding-bottom: 40px;
+}
+
+.cont-intr{
+  padding-left: 30px;
+}
+
+.cont-intr .scroll{
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cont-intr .dl-award{
+  position: relative;
+  overflow-x: auto;
+  width: 100%;
+}
+
+.cont-intr .dl-award .awards {
+  width: 1041px;
+  height: 244px;
+  background: url(//game.gtimg.cn/images/val/ag_w/download/dl-award-20260814.png) no-repeat;
+  margin: 0 32px 0 0;
+}
+
+.cont-intr .dl-award .btn-get-dlaward{
+  position: absolute;
+  left: 274px;
+  top: 590px;
+}
+
+#nav_top .login-box{
+  max-width: 390px;
+  line-height: 1.2;
+}
+
+.btn-getaward {
+  width: 388px;
+  height: 91px;
+  background: url(//game.gtimg.cn/images/val/ag_w/download/btn-get-m.png) no-repeat;
+  display: block;
+  position: absolute;
+  top: 315px;
+  left: 298px;
+  font-size: 42px;
+  font-weight: bold;
+  text-indent: 140px;
+  line-height: 91px;
+  color: #0f1923;
+}
+
+.pctxt{
+  display: none !important;
+}
+
+.btn-box-wrap a{
+  display: block;
+}
+
+.update-yl{
+  display: none !important;
+}
+
+.download-row1{
+  width: 100%;
+  display: flex;
+}
+
+.download-row4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  width: 686px;
+  height: 80px;
+  background-color: #d9d8d1;
+  color: #12212f;
+  font-size: 24px;
+  line-height: 80px;
+  text-align: center;
+  margin-top: 45px;
+  border: 1px dashed #e1bbb8;
+  padding: 0 65px;
+}
+
+.download-row4 .left {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  position: relative;
+  top: 3px;
+}
+.download-row4 .icon {
+  position: relative;
+  top: -3px;
+  display: block;
+  width: 19px;
+  height: 22px;
+  background-image: url(https://game.gtimg.cn/images/val/ag_w/download/icon-download-gift.png);
+  margin-right: 3px;
+}
+
+.download-row4 .receive {
+  color: #ff4655;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+
+.cont1 .new-user-fuli {
+  position: relative;
+  margin-top: 65px;
+  width: 687px;
+  height: 227px;
+}
+
+.cont1 .new-user-fuli .img,
+.cont1 .new-user-fuli .fuli-img-wrap {
+  position: absolute;
+  width: 687px;
+  height: 272px;
+  bottom: 0;
+  left: 0;
+  background: url(https://game.gtimg.cn/images/val/ag_w/download/download-new-user-award-m.png) no-repeat 0 0/100% 100%;
+}
+
+.cont1 .new-user-fuli .info {
+  position: absolute;
+  text-align: center;
+  height: 50px;
+  line-height: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 10px;
+  color: #ece8e1;
+  font-size: 20px;
+}
+
+.cont1 .new-user-fuli .info::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  background-color: #ff4655;
+  bottom: 5px;
+  left: 0;
+}
+
+.cont1 .new-user-fuli .info b {
+  font-style: normal;
+  font-weight: bold;
+}
+
+.cont1 .new-user-fuli .info em {
+  font-style: normal;
+  color: #ff4655;
+}
+
+.cont-wegame{
+  margin-top: 68px;
+}
+
+.cont-wegame .cont-line{
+  margin-top: 0;
+}
+
+.way-box{
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  padding-left: 30px;
+}
+
+.way-box .font1{
+  font-weight: bold;
+  font-size: 40px;
+  color: #12212f;
+  line-height: 40px;
+  position: relative;
+  margin-right: 74px;
+}
+
+.way-box .font1::after{
+  content: '';
+  width: 1px;
+  height: 63px;
+  background-color: #0f1923;
+  position: absolute;
+  right: -37px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.btn-wegame-m{
+  background: url(//game.gtimg.cn/images/val/ag_w/download/btn-wegame.png) no-repeat;
+  width: 220px;
+  height: 79px;
+  display: flex;
+  align-items: center;
+  padding-left: 55px;
+}
+
+.btn-wegame{
+  display: none;
+}
+
+.btn-wegame-m span{
+  display: block;
+  width: 100%;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+}
+
+.cont2 .font1{
+  font-weight: bold;
+  font-size: 40px;
+  color: #12212f;
+  line-height: 40px;
+  padding: 60px 0 30px;
+}
+
+
+.wegametips{
+  width: 592px;
+  height: 308px;
+  background-color: #ece8e1;
+  border: none;
+  position: relative;
+}
+
+.wegametips .dia-con{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.wegametips .p1{
+  color: #12212f;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.wegametips .p2{
+  color: #69746d;
+  font-size: 30px;
+  line-height: 1.3;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.wegametips .btn-confirm{
+  width: 264px;
+  height: 69px;
+  font-size: 30px;
+  text-align: center;
+  color: #ece8e1;
+  line-height: 69px;
+  background-color: #ff4655;
+}
+
+.wegametips .btn-close{
+  background: url(//game.gtimg.cn/images/val/ag_w/download/tips-btn-close.png) no-repeat;
+  width: 25px;
+  height: 26px;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+}
+
+.btn-get-dlaward {
+  display: block;
+  width: 150px;
+  height: 43px;
+  position: relative;
+}
+
+.btn-get-dlaward::before,
+.btn-get-dlaward::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 100%;
+  transition: height .2s linear;
+  -webkit-transition: height .2s linear;
+}
+
+.btn-get-dlaward::before {
+  top: 0;
+  height: 42%;
+  border: 1px solid #b4bab0;
+  border-bottom: 0;
+}
+
+.btn-get-dlaward::after {
+  bottom: 0;
+  height: 42%;
+  border: 1px solid #b4bab0;
+  border-top: 0;
+}
+
+.btn-get-dlaward .btn-text {
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  font-weight: 600;
+  line-height: 36px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.btn-get-dlaward .btn-square {
+  width: 141px;
+  height: 36px;
+  background-color: #ff4655;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-get-dlaward .btn-square::before,
+.btn-get-dlaward .btn-square::after {
+  content: '';
+  width: 5px;
+  height: 5px;
+  background-color: #0f1923;
+  position: absolute;
+  transition: all 0.3s ease;
+}
+
+.btn-get-dlaward .btn-square::before {
+  left: 0;
+  top: 0;
+}
+
+.btn-get-dlaward .btn-square::after {
+  right: 0;
+  bottom: 0;
+}
+
+.btn-get-dlaward.gray {
+  pointer-events: none;
+}
+
+.btn-get-dlaward.gray .btn-square {
+  background: #616161;
+}
+
+/* ��ȡ��ʾ���� */
+body .dia-getaward{
+  width: 690px;
+  height: 357px;
+}
+
+.dia-getaward .dia-con{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dia-getaward .dia-con .text{
+  font-size: 26px;
+  text-align: center;
+  color: #ece8e1;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.float-right-zm{
+  display: none !important;
+}
