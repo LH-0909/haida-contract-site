@@ -1,0 +1,1 @@
+const fs=require('fs'),{PNG}=require('pngjs');const dir='assets/weapons';for(const f of fs.readdirSync(dir)){const p=PNG.sync.read(fs.readFileSync(dir+'/'+f));let t=0;for(let i=3;i<p.data.length;i+=4)if(p.data[i]<128)t++;console.log(f,p.width+'x'+p.height,'ratio',(p.width/p.height).toFixed(2),'transparent%',(t/(p.width*p.height)*100).toFixed(1))}

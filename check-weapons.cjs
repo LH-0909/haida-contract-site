@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});const p=await b.newPage({viewport:{width:1920,height:1080}}),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:5173');await p.waitForTimeout(4000);await p.locator('.cont4').scrollIntoViewIfNeeded();await p.waitForTimeout(1200);
+const tabs=await p.locator('.weapon-tab-select a').allTextContents();
+const boxes=await p.locator('.btn-select-weapon').count();
+const showName=await p.locator('.weapon-bname').textContent();
+const shown=await p.locator('.weapon-bimg img').evaluate(x=>({src:x.getAttribute('src'),w:x.naturalWidth,h:x.naturalHeight,rendW:Math.round(x.getBoundingClientRect().width),rendH:Math.round(x.getBoundingClientRect().height)}));
+await p.locator('.btn-select-weapon').nth(2).click({force:true});await p.waitForTimeout(600);
+const afterName=await p.locator('.weapon-bname').textContent();
+await p.locator('.weapon-tab-select a').nth(2).click({force:true});await p.waitForTimeout(800);
+const tabPick=await p.locator('.weapon-bname').textContent();
+const imgs=await p.locator('.weapon-simg img').evaluateAll(es=>es.map(x=>({src:decodeURIComponent(x.getAttribute('src')),ok:x.naturalWidth>0})));
+await p.locator('.cont4').screenshot({path:'reference/custom-weapons.png'});
+console.log(JSON.stringify({tabs,boxes,showName,shown,afterName,tabPick,imgs,errors},null,2));await b.close()})();

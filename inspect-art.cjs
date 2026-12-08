@@ -1,0 +1,1 @@
+const fs=require('fs'),{PNG}=require('pngjs');for(const f of fs.readdirSync('assets/heroes')){const p=PNG.sync.read(fs.readFileSync('assets/heroes/'+f));let transparent=0;for(let i=3;i<p.data.length;i+=4)if(p.data[i]<255)transparent++;console.log(f,p.width,p.height,'transparent pixels',transparent)}

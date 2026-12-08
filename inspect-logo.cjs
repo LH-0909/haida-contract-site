@@ -1,0 +1,3 @@
+const fs=require('fs'),{PNG}=require('pngjs');const p=PNG.sync.read(fs.readFileSync('assets/logo/logo.png'));const px=(x,y)=>{const i=(y*p.width+x)*4;return [p.data[i],p.data[i+1],p.data[i+2],p.data[i+3]]};console.log('corners',px(0,0),px(p.width-1,0),px(0,p.height-1),px(p.width-1,p.height-1));console.log('center',px(p.width>>1,p.height>>1));
+// 估算内容边界：与角落背景色差异明显的像素范围
+const bg=px(0,0);const diff=(c)=>Math.abs(c[0]-bg[0])+Math.abs(c[1]-bg[1])+Math.abs(c[2]-bg[2]);let minX=p.width,minY=p.height,maxX=0,maxY=0;for(let y=0;y<p.height;y+=2)for(let x=0;x<p.width;x+=2){if(diff(px(x,y))>60){if(x<minX)minX=x;if(x>maxX)maxX=x;if(y<minY)minY=y;if(y>maxY)maxY=y}}console.log('content box',minX,minY,maxX,maxY,'of',p.width,p.height);
