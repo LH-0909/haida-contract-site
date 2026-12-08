@@ -9,7 +9,7 @@ window.customWeapons=[
 ];
 window.renderCustomWeapons=function(){
   const list=window.customWeapons.map(function(w,i){
-    return {id:i+1,name:w.name,e_name:'weapon'+(i+1),icon:'/assets/weapons/'+encodeURIComponent(w.name+'.png'),gun:{type_name:w.type,price:w.price,main_firing_mode:w.mode,penetration_name:w.penetration}};
+    return {id:i+1,name:w.name,e_name:'weapon'+(i+1),icon:'assets/weapons/'+encodeURIComponent(w.name+'.png'),gun:{type_name:w.type,price:w.price,main_firing_mode:w.mode,penetration_name:w.penetration}};
   });
   window.gunsList=list;
   window.gunsTypeList={};
