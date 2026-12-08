@@ -1,8 +1,25 @@
 # 海大合同官网首页复刻
 
+**在线访问：https://lh-0909.github.io/haida-contract-site/**
+
 参考页面：https://val.qq.com/main.html
 
-## 启动
+## 静态发布（GitHub Pages）
+
+`docs/` 是发布目录，由 `node build-static.cjs` 生成：复制页面、样式、脚本与压缩后的素材，并把新闻、视频、赛事、轮播数据指向本地快照 `docs/data`。
+
+修改源码后重新发布：
+
+```powershell
+node build-static.cjs
+git add -A
+git commit -m "更新"
+git push origin main
+```
+
+推送后 GitHub Pages 会自动重建，约 1 分钟生效。
+
+## 本地启动
 
 需要 Node.js 18 或更新版本。运行页面本身无需安装依赖。
 
