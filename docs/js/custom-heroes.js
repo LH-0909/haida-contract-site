@@ -1,5 +1,5 @@
 // 素材来自用户提供的 D:\图片，文件名用于展示名称。
-window.customHeroes = ['奥特悦', '奶悦', '学吧悦', '学末悦', '蜘蛛悦', '光头桐', '海王桐', '牛仔桐', '重装桐', '钢铁桐'].map(function(name,index){return {id:index+1,name:name,e_name:name,icon:'assets/heroes/'+encodeURIComponent(name)+'.webp',agent:{position_name:'先锋',desc:''}}});
+window.customHeroes = ['奥特悦', '奶悦', '学吧悦', '学末悦', '蜘蛛悦', '光头桐', '海王桐', '牛仔桐', '重装桐', '钢铁桐', '四级终结者'].map(function(name,index){return {id:index+1,name:name,e_name:name,icon:'assets/heroes/'+encodeURIComponent(name)+'.webp',agent:{position_name:'先锋',desc:''}}});
 window.renderCustomHeroes = function(){
   const heroes=window.customHeroes;
   newHeroIndex=0;
